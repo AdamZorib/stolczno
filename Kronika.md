@@ -402,7 +402,7 @@ Leży kilka kilometrów na zachód od wsi. [46](http://maps.mapywig.org/m/German
 
 W 1885 roku wóz pocztowy jechał stamtąd do Stołczna 55 minut. [35](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=841)
 
-**Kroniki okolicy** [Krępsk](https://adamzorib.github.io/krepsk/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Krępsk](https://adamzorib.github.io/krepsk/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Stołcznie z mapy
 

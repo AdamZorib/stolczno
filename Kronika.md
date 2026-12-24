@@ -8,7 +8,7 @@ Stołczno leży w gminie Człuchów, przy drodze krajowej numer 25, na skrzyżo
 
 ### Szkielety z nożami
 
-Zanim powstała wieś, przy dzisiejszej szosie chowano zmarłych. Stare wykazy wymieniają kurhan między Szczytnem a Stołcznem. Były w nim szkielety z nożami. Leżał na ziemi Szczytna, ale tuż obok. [5](https://polona.pl/preview/cc4867d3-4135-4f9e-a1b8-078921572c3f)
+Zanim powstała wieś, przy dzisiejszej szosie chowano zmarłych. Stare wykazy wymieniają kurhan między [Szczytnem](https://adamzorib.github.io/szczytno/) a Stołcznem. Były w nim szkielety z nożami. Leżał na ziemi Szczytna, ale tuż obok. [5](https://polona.pl/preview/cc4867d3-4135-4f9e-a1b8-078921572c3f)
 
 ### Peter i Nyclause
 
@@ -154,7 +154,7 @@ Wiadomość w gazecie z Torunia. [37](https://archive.org/details/kpbc.umk.pl.
 
 ### Pan Furbach
 
-Majątek należał wtedy do Furbacha, dawnego nadleśniczego. Od 1874 roku prowadził też urząd stanu cywilnego dla Stołczna, Pawłówka i Krępska. [32](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) W 1892 roku dwór miał cegielnię, wiatrak i mleczarnię. [39](https://www.digitale-sammlungen.de/de/view/bsb11523042?page=55) Kościoła już nie było. Rozebrano go w XIX wieku i zostały po nim dwa dzwony. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n274/mode/1up) Oba oddano w czasie pierwszej wojny światowej. Jeden był z 1609 roku. Trzeci dzwon, odlany w Gdańsku w 1892 roku, wisiał w osobnej dzwonnicy jeszcze w czasie drugiej wojny. [53](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html)
+W 1874 roku majątek należał do Furbacha, dawnego nadleśniczego. Od tego roku prowadził on też urząd stanu cywilnego dla Stołczna, Pawłówka i Krępska. [32](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) W 1892 roku dwór miał cegielnię, wiatrak i mleczarnię. [39](https://www.digitale-sammlungen.de/de/view/bsb11523042?page=55) Kościoła już nie było. Rozebrano go w XIX wieku i zostały po nim dwa dzwony. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n274/mode/1up) Oba oddano w czasie pierwszej wojny światowej. Jeden był z 1609 roku. Trzeci dzwon, odlany w Gdańsku w 1892 roku, wisiał w osobnej dzwonnicy jeszcze w czasie drugiej wojny. [53](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html)
 
 ### Seehaferowie
 
@@ -212,9 +212,9 @@ W styczniu 1989 roku rolnicy ze Stołczna, Krępska i [Kołdowa](https://adamz
 
 ### „Nieuk” i „Nie w sosie”
 
-Na początku XXI wieku uczniowie w Stołcznie wydawali gazetkę „Nieuk”. Kabaret „Nie w sosie” grał „Lektury na wesoło”. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618) W 2001 roku ich szkole groziło zamknięcie, tak jak szkołom w [Barkowie](https://adamzorib.github.io/barkowo/) i Biskupnicy. Dyrektorzy trzech szkół podpisali porozumienie. W Barkowie zostało gimnazjum, w Stołcznie podstawówka z filią w Biskupnicy. Do Stołczna i Biskupnicy chodziło razem 235 uczniów. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
+Na początku XXI wieku uczniowie w Stołcznie wydawali gazetkę „Nieuk”. Kabaret „Nie w sosie” grał „Lektury na wesoło”. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618) W 2001 roku ich szkole groziło zamknięcie, tak jak szkołom w [Barkowie](https://adamzorib.github.io/barkowo/) i Biskupnicy. W lutym 2002 roku dyrektorzy trzech szkół podpisali porozumienie. W Barkowie zostało gimnazjum, w Stołcznie podstawówka z filią w Biskupnicy. Do Stołczna i Biskupnicy chodziło razem 235 uczniów. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
 
-Rok później rodzice poprosili szkołę o kurs komputerowy. Chcieli „dorównać wiedzą informatyczną swoim pociechom”. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74592)
+W 2003 roku rodzice poprosili szkołę o kurs komputerowy. Chcieli „dorównać wiedzą informatyczną swoim pociechom”. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74592)
 
 ### Dzwonnica u sąsiadów
 
@@ -238,7 +238,7 @@ W czerwcu 2003 roku Polacy decydowali, czy wejść do Unii Europejskiej. W St
 
 ### Dziesięć miesięcy w lesie
 
-W 2008 roku czterej czwartoklasiści przez dziesięć miesięcy obserwowali, jak zmienia się las. Zajęli drugie miejsce w konkursie leśników i pojechali nad morze. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535)
+Czterej czwartoklasiści przez dziesięć miesięcy obserwowali, jak zmienia się las. W 2008 roku zajęli drugie miejsce w konkursie leśników i pojechali nad morze. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535)
 
 ### Dziś
 
@@ -416,7 +416,7 @@ Leży kilka kilometrów na zachód od wsi. [49](http://maps.mapywig.org/m/German
 
 W 1885 roku wóz pocztowy jechał stamtąd do Stołczna 55 minut. [36](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=841)
 
-**Kroniki okolicy** [Krępsk](https://adamzorib.github.io/krepsk/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Bińcze](https://adamzorib.github.io/bincze/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Krępsk](https://adamzorib.github.io/krepsk/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Stołcznie z mapy
 

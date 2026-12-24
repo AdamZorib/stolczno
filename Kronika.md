@@ -56,7 +56,7 @@ Prośba szlachty w druku z 1935 roku. Stołczno jest drugie na liście. [9](h
 
 ### Nauczyciel krawiec
 
-Pierwszego nauczyciela zapisano w księgach kościelnych w 1753 roku. Był krawcem. Chłopi płacili mu nie pieniędzmi, lecz w naturze. Dzieci przychodziły też z Pawłówka. Uczył wiele lat, „ale tylko troje dzieci umiało pisać”. Rachunków nie było wcale. [3](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-stolczno.html)
+Pierwszego nauczyciela zapisano w księgach kościelnych w 1753 roku. Był krawcem. Chłopi płacili mu nie pieniędzmi, lecz w naturze. Dzieci przychodziły też z [Pawłówka](https://adamzorib.github.io/pawlowko/). Uczył wiele lat, „ale tylko troje dzieci umiało pisać”. Rachunków nie było wcale. [3](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-stolczno.html)
 
 ### Siostra spłaca siostrę
 
@@ -208,7 +208,7 @@ W maju 1969 roku piąta klasa miała lekcję rysunku na dworze. Fotograf z ga
 
 ### Kto pierwszy, ten gorszy
 
-W styczniu 1989 roku rolnicy ze Stołczna, Krępska i Kołdowa spierali się z [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) [Wyczechy](https://adamzorib.github.io/wyczechy/). Gorzelnia w [Biskupnicy](https://adamzorib.github.io/biskupnica/) podała cenę ziemniaków dopiero w dniu, w którym zaczęła je skupować. Po kilku dniach cenę zmieniła. Kto przywiózł ziemniaki później, dostawał więcej. Kto się pospieszył, stracił nawet ponad 300 tysięcy złotych. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898) Trzy lata wcześniej brakowało nawozów. W marcu 1986 roku magazyny „świeciły pustkami”, a przed każdą dostawą ustawiała się kolejka. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3598)
+W styczniu 1989 roku rolnicy ze Stołczna, Krępska i [Kołdowa](https://adamzorib.github.io/koldowo/) spierali się z [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) [Wyczechy](https://adamzorib.github.io/wyczechy/). Gorzelnia w [Biskupnicy](https://adamzorib.github.io/biskupnica/) podała cenę ziemniaków dopiero w dniu, w którym zaczęła je skupować. Po kilku dniach cenę zmieniła. Kto przywiózł ziemniaki później, dostawał więcej. Kto się pospieszył, stracił nawet ponad 300 tysięcy złotych. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898) Trzy lata wcześniej brakowało nawozów. W marcu 1986 roku magazyny „świeciły pustkami”, a przed każdą dostawą ustawiała się kolejka. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3598)
 
 ### „Nieuk” i „Nie w sosie”
 
@@ -416,7 +416,7 @@ Leży kilka kilometrów na zachód od wsi. [49](http://maps.mapywig.org/m/German
 
 W 1885 roku wóz pocztowy jechał stamtąd do Stołczna 55 minut. [36](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=841)
 
-**Kroniki okolicy** [Krępsk](https://adamzorib.github.io/krepsk/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Krępsk](https://adamzorib.github.io/krepsk/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Bińcze](https://adamzorib.github.io/bincze/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Stołcznie z mapy
 

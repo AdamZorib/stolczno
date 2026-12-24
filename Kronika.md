@@ -1,0 +1,554 @@
+# Kronika. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## Do 1454 · Budować grody albo je burzyć
+
+Stołczno leży w gminie Człuchów, przy drodze krajowej numer 25, na skrzyżowaniu z drogą do Krępska. [1](https://pl.wikipedia.org/wiki/Sto%C5%82czno) Do 1945 roku nazywało się Stolzenfelde. Można to przetłumaczyć jako „dumne pole”.
+
+### Peter i Nyclause
+
+15 września 1356 roku w Tucholi wielki mistrz Winrich von Kniprode nadał te ziemie dwóm „wiernym” ludziom, Peterowi i Nyclause Trebenitzowi. Dostali 64 [łany](https://adamzorib.github.io/czarne/slownik.html#lan), każdy połowę. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Za to mieli stawać na wojnę w zbrojach i bronić kraju. Mieli też pomagać zamkom: „nowe budować, stare naprawiać albo burzyć”. Podatek był mały, korzec owsa z łanu. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+![„Naszemu wiernemu Peterowi i Nyclause Trebenitz”](assets/przywilej1356.webp)
+
+Przywilej wielkiego mistrza w druku z 1921 roku. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Dokument nie mówi o sołtysie, o kościele ani o osadnikach. Stołczno było od początku majątkiem rycerskim, a nie zwykłą wsią. Jeszcze w 1903 roku historyk pisał, że nie ma ono żadnego krzyżackiego przywileju. [4](https://polona.pl/preview/0a632ebf-f34e-430a-9ec3-66e1595dda70) Osiemnaście lat później przywilej wydrukowano. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+## 1454–1772 · „A wszyscy za jednego”
+
+### Spalony folwark
+
+W 1570 roku Stołczno dzieliło trzech szlachciców. Największą część, 30 łanów, miał Balthasar Weidelstedt. Christophorus Klaman miał 24. Przy najmniejszej, należącej do Petrusa Klamana, poborca dopisał po łacinie: „w tym roku spłonęła”. [5](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n246/mode/1up)
+
+![„Hoc anno igni periit”](assets/pobor1570.webp)
+
+Zapis o podatku po łacinie. Słowa z tytułu są w szóstym wierszu. [5](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n246/mode/1up)
+
+Klamanowie mieli w herbie srebrnego jelenia na niebieskim polu i złotą gwiazdę nad jego głową. [6](https://www.digitale-sammlungen.de/de/view/bsb10428748?page=452)
+
+### Kościół inowierców
+
+W 1628 roku arcybiskup zapisał, że kościół w Stołcznie mają „inowiercy”, czyli luteranie. Wizytator z 1653 roku uważał, że trzymają go bezprawnie. Nic to nie zmieniło. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno.html)
+
+### Marunia i dwie Wedelsztedziny
+
+W 1648 roku podatek ze Stołczna płaciły Piotrowa Wedelsztedzina, Balcerowa Wedelsztedzina i Marunia. [31](https://www.digitale-sammlungen.de/de/view/bsb11523042?page=55) „Piotrowa” to żona albo wdowa po Piotrze. Dwie z trzech części majątku były więc w rękach kobiet.
+
+### Leżące drewno
+
+15 sierpnia 1696 roku okoliczna szlachta poprosiła zamek w Człuchowie o dwie rzeczy: pastwisko i „drew leżących na opał”. Obiecała płacić i nie robić szkód. „Jeden za drugiego podpisuje się, a wszyscy za jednego”. Ze Stołczna podpisał się Friedrich Murung. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) To najpewniej rodzina Maruni z 1648 roku.
+
+![„Jeden za drugiego”](assets/pastwisko1696.webp)
+
+Prośba szlachty w druku z 1935 roku. Stołczno jest drugie na liście. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Siostra spłaca siostrę
+
+W XVIII wieku majątek przeszedł na rodzinę Weiherów. Po bracie odziedziczyła go Franziska Albertina von Somnitz. Spłaciła siostrę i przekazała Stołczno synowi. [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/141) W 1773 roku młody pan von Somnitz mieszkał w Berlinie, a dwór dzierżawił niejaki Hübner. [41](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html)
+
+## 1772–1871 · Nauczycielka potrzebna od zaraz
+
+### Wiatrak i browar
+
+W 1789 roku Stołczno miało 25 [dymów](https://adamzorib.github.io/czarne/slownik.html#dym), folwark i luterański kościół. Właściciel majątku sądził mieszkańców. [10](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=365) Na mapie z tamtych lat na północ od wsi stoi wiatrak, a na skraju browar. [11](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+![Wiatrak i browar](assets/mapa1800.webp)
+
+Wieś stoi po obu stronach drogi. Na jej skraju podpisano Brauerey, czyli browar. [11](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+### Panowie Krieger
+
+W 1804 roku urodził się tu Gotthilf Leopold Krieger, syn właściciela. Skończył szkołę w Elblągu i prawo. W 1827 roku przejął majątek po ojcu i wkrótce potem zmarł. [12](https://www.digitale-sammlungen.de/de/view/bsb11490856?page=8) W 1823 roku pan Krieger ze Stołczna zamówił drukowaną kronikę Krzyżaków. [13](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
+
+### Olszowe bagno
+
+Folwark na południe od wsi nazywał się Ellerbruch, czyli olszowe bagno. 4 września 1841 roku rejencja ogłosiła, że folwark ma nową nazwę: Friedrichshof. [15](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=634) Dziś jest to Dobojewo. [40](https://pl.wikipedia.org/wiki/Dobojewo_(wojew%C3%B3dztwo_pomorskie))
+
+![Nowa nazwa folwarku](assets/ellerbruch1841.webp)
+
+Ogłoszenie rejencji z 4 września 1841 roku. [15](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=634)
+
+### Caroline Konarska
+
+Caroline była córką owczarza z Jaromierza. Straciła ojca i miała opiekuna. Wyszła za Andreasa Konarskiego ze Stołczna. 15 grudnia 1841 roku skończyła wymagany wiek i od razu zażądała, żeby jej majątek był oddzielony od majątku męża. Sąd ogłosił to w dzienniku. [16](https://www.digitale-sammlungen.de/de/view/bsb10014914?page=313)
+
+### Muzyka i francuski
+
+W lutym 1843 roku właściciel majątku, pan Remmert, szukał nauczycielki do dwojga dzieci. Miała uczyć zwykłych przedmiotów, a do tego muzyki i francuskiego. Tuż pod spodem kupiec Farina ogłaszał, gdzie można dostać prawdziwą wodę kolońską. [17](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=96)
+
+![Muzyka, francuski i woda kolońska](assets/nauczycielka1843.webp)
+
+Dwa sąsiednie ogłoszenia w dzienniku urzędowym. [17](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=96)
+
+Ponad dwadzieścia lat później Remmert szukał nauczyciela do wiejskiej szkoły. Sam mieszkał już pod Człuchowem. [21](https://www.digitale-sammlungen.de/de/view/bsb10014937?page=228)
+
+### Kradzież w pociągu
+
+6 sierpnia 1852 roku między Gdańskiem a Bydgoszczą okradziono wysokiego urzędnika, pana von Puttkammera. Zginęły cztery cenne papiery. Pierwszy na liście nazywał się „Stolzenfelde” i był wart 800 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). [19](https://www.digitale-sammlungen.de/de/view/bsb10486464?page=318) Takie papiery wystawiano pod zastaw majątków. Chodziło najpewniej o Stołczno. Dopiero pięć lat później sąd je unieważnił. [20](https://www.digitale-sammlungen.de/de/view/bsb10694689?page=236)
+
+### Podoficer Riebeling
+
+3 lipca 1866 roku w bitwie pod Sadową lekko ranny został podoficer Friedrich Riebeling ze Stołczna. [22](https://www.digitale-sammlungen.de/de/view/bsb10000677?page=638) Dwa lata później wieś miała 197 mieszkańców. [23](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up)
+
+## 1871–1918 · Kartka do Patagonii
+
+### Nowa poczta
+
+Od 1881 roku listy do Krępska, [Gwieździna](https://adamzorib.github.io/gwiezdzin/) i Pawłówka szły przez małe Stołczno. [26](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=338) Wóz pocztowy wyjeżdżał z Człuchowa za piętnaście ósma i za dwadzieścia dziewiąta był tutaj. [28](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=841)
+
+![Dwór przy szosie](assets/mapa1874.webp)
+
+Skrótem Zgl. oznaczono dwie cegielnie, w Stołcznie i we Friedrichshofie. [25](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
+
+### Telegraf
+
+3 września 1884 roku w Stołcznie otwarto telegraf. W tym samym numerze dziennika poczta ogłosiła, że kartka do Patagonii kosztuje dziesięć fenigów. [27](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=762)
+
+![Patagonia i Stołczno](assets/telegraf1884.webp)
+
+Dwa ogłoszenia poczty z jednego numeru dziennika urzędowego. [27](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=762)
+
+### Trzydzieści osiem kur
+
+8 czerwca 1885 roku nad Peterhofem, majątkiem między Stołcznem a Krępskiem, przez pięć minut padał grad. Kule były jak orzechy włoskie. Zniszczyły większość żyta i zabiły 38 włoskich kur pana von Zanthiera. Zaraz potem piorun uderzył obok dużej stodoły i wybił w ziemi szeroki dół. [29](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_134_137905/page/n1/mode/1up)
+
+![Pięć minut gradu](assets/grad1885.webp)
+
+Wiadomość w gazecie z Torunia. [29](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_134_137905/page/n1/mode/1up)
+
+### Pan Furbach
+
+Majątek należał wtedy do Furbacha, dawnego nadleśniczego. Prowadził też urząd stanu cywilnego dla czterech miejscowości. [24](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) W 1892 roku dwór miał cegielnię, wiatrak i mleczarnię. [31](https://www.digitale-sammlungen.de/de/view/bsb11523042?page=55) Kościoła już nie było. Rozebrano go w XIX wieku i zostały po nim dwa dzwony. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n274/mode/1up) Oba oddano w czasie pierwszej wojny światowej. Jeden był z 1609 roku. [41](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html)
+
+### Głosować u sąsiada
+
+W listopadzie 1898 roku wybierano posłów. Krępsk miał 713 mieszkańców, Stołczno 174. Mimo to mieszkańcy Krępska musieli iść głosować do Stołczna. Wyborcy katolickiej partii Centrum napisali do Berlina, że to celowe utrudnienie. Kandydował sam [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat). [34](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
+
+![Protest wyborców](assets/protest1899.webp)
+
+Fragment protestu w druku pruskiego sejmu. [34](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
+
+## 1918–1945 · Dwa razy więcej ludzi
+
+### Nowe zagrody
+
+W 1910 roku w Stołcznie mieszkały 142 osoby, w 1925 roku już 315. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65/mode/1up) [41](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html) Na mapie z 1935 roku na polach daleko od dworu stoją pojedyncze zagrody. [38](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Najpewniej część ziemi podzielono między nowych gospodarzy. Dokumentu o tym nie znaleźliśmy.
+
+### Jedna klasa
+
+W 1927 roku jeden nauczyciel uczył 44 dzieci w jednej izbie. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+
+### 24 lutego 1945
+
+Kiedy ruszyło radzieckie uderzenie, w Stołcznie stał sztab niemieckiej 32. Dywizji Piechoty. [39](https://archive.org/details/33rd-waffen-grenadier-division) Co przeżyli wtedy mieszkańcy, nie wiemy. Został po nich między innymi leśny cmentarz. W 1992 roku widać było na nim 23 groby. [42](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz-2.html)
+
+## Od 1945 · „Trzeba się wziąć samemu do roboty”
+
+### Trzydzieści sześć rodzin
+
+We wrześniu 1947 roku mieszkało tu 36 rodzin, w tym jedna ukraińska. [44](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Od 1954 do 1961 roku Stołczno było siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada), do której należały Krępsk i Pawłówko. [45](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) [46](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc)
+
+### Krowa pozuje
+
+W maju 1969 roku piąta klasa wyszła na lekcję rysunku na łąkę. Fotograf z gazety zrobił im zdjęcie. „Wdzięcznym z pewnością obiektem jest pasąca się krowa”, napisano pod spodem. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69863)
+
+### Ziemniaki bez ceny
+
+W styczniu 1989 roku rolnicy ze Stołczna, Krępska i Kołdowa byli źli na [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) [Wyczechy](https://adamzorib.github.io/wyczechy/). Oddali ziemniaki do gorzelni w [Biskupnicy](https://adamzorib.github.io/biskupnica/), a cenę poznali dopiero po fakcie. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898)
+
+### „Nieuk” i „Nie w sosie”
+
+W 2002 roku szkoła w Stołcznie była jedną z najżywszych w gminie. Uczniowie wydawali gazetkę „Nieuk”. Kabaret „Nie w sosie” grał „Lektury na wesoło”. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618) Groziło jej zamknięcie, tak jak szkołom w [Barkowie](https://adamzorib.github.io/barkowo/) i Biskupnicy. Dyrektorzy trzech szkół podpisali porozumienie. W Barkowie zostało gimnazjum, w Stołcznie podstawówka z filią w Biskupnicy. Do Stołczna i Biskupnicy chodziło razem 235 uczniów. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
+
+Rok później rodzice poprosili szkołę o kurs komputerowy. Chcieli „dorównać wiedzą informatyczną swoim pociechom”. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74592)
+
+### Park
+
+Dworski park to dwa hektary starych drzew. Długo nikt o niego nie dbał. Zarósł po pas i nie było widać nawet stawu. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576) Sołtys Stefan Miszczuk zebrał kilka osób i zaczął sprzątać. Potem przyłączali się inni. Bywało, że pracowało naraz pięćdziesiąt osób. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417)
+
+Po dwóch latach były tam scena, alejki, ławki i staw z rybami. We wrześniu 2008 roku w parku odbyły się dożynki całej gminy. O dziewiątej wieczorem na stawie rozbłysła niespodzianka przygotowana przez sołtysa. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576) „Trzeba się wziąć samemu do roboty”, tłumaczył, jak się przekonuje sąsiadów. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417)
+
+### Dziesięć miesięcy w lesie
+
+W 2008 roku czterej czwartoklasiści przez dziesięć miesięcy obserwowali, jak zmienia się las. Zajęli drugie miejsce w konkursie leśników i pojechali nad morze. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535)
+
+### Dziś
+
+W 2009 roku woda z wodociągu dotarła do ostatnich sześciu gospodarstw. „Nasza studnia wysychała, więc musieliśmy wozić”, opowiadali ludzie. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82461) W 2021 roku Stołczno miało 174 mieszkańców. [2](https://www.polskawliczbach.pl/wies_Stolczno) W 1895 roku było ich dokładnie tyle samo. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178)
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**15 IX 1356** — Przywilej dla Petera i Nyclause Trebenitza. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**1570** — Trzej szlachcice i spalona część majątku. [5](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n246/mode/1up)
+
+**1628** — Arcybiskup pisze o kościele inowierców. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno.html)
+
+**1648** — Podatek płacą Marunia i dwie Wedelsztedziny. [31](https://www.digitale-sammlungen.de/de/view/bsb11523042?page=55)
+
+**15 VIII 1696** — Prośba o pastwisko i leżące drewno. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1773** — Właściciel mieszka w Berlinie. [41](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html)
+
+**3 XI 1804** — Rodzi się Gotthilf Leopold Krieger. [12](https://www.digitale-sammlungen.de/de/view/bsb11490856?page=8)
+
+**4 IX 1841** — Folwark Ellerbruch zmienia nazwę na Friedrichshof. [15](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=634)
+
+**22 II 1842** — Sąd ogłasza decyzję Caroline Konarskiej. [16](https://www.digitale-sammlungen.de/de/view/bsb10014914?page=313)
+
+**II 1843** — Pan Remmert szuka nauczycielki. [17](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=96)
+
+**6 VIII 1852** — Kradzież papieru „Stolzenfelde” w pociągu. [19](https://www.digitale-sammlungen.de/de/view/bsb10486464?page=318)
+
+**3 VII 1866** — Friedrich Riebeling ranny pod Sadową. [22](https://www.digitale-sammlungen.de/de/view/bsb10000677?page=638)
+
+**1874** — Urząd stanu cywilnego dla czterech miejscowości. [24](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403)
+
+**3 IV 1881** — Nowa agencja pocztowa. [26](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=338)
+
+**3 IX 1884** — Otwarcie telegrafu. [27](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=762)
+
+**8 VI 1885** — Grad zabija 38 kur w Peterhofie. [29](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_134_137905/page/n1/mode/1up)
+
+**XI 1898** — Krępsk głosuje w Stołcznie. [34](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
+
+**1925** — 315 mieszkańców, najwięcej w spisach. [41](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html)
+
+**1927** — Szkoła ma 44 uczniów. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+
+**24 II 1945** — We wsi stoi sztab niemieckiej dywizji. [39](https://archive.org/details/33rd-waffen-grenadier-division)
+
+**14 IX 1947** — 36 rodzin. [44](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+**V 1969** — Lekcja rysunku na łące. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69863)
+
+**I 1989** — Spór o cenę ziemniaków. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898)
+
+**IV 2001** — Ponad trzydziestu gimnazjalistów szuka w lesie sideł. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67580)
+
+**II 2002** — Trzy szkoły zawierają porozumienie. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
+
+**VII 2008** — Czwartoklasiści wracają znad morza. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535)
+
+**IX 2008** — Dożynki gminne w odnowionym parku. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576)
+
+**X 2009** — Wodociąg dociera do ostatnich gospodarstw. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82461)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Stołcznie?
+
+*Do 1910 roku majątek z wsią, w 1925 roku gmina wiejska, od 2002 roku wieś*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| 1818 | 139 | 29 dymów. [14](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=398) |
+| 1847 | 223 | 32 domy. [18](https://www.digitale-sammlungen.de/de/view/bsb11416184?page=126) |
+| 1868 | 197 | 17 domów. 171 ewangelików, 26 katolików. [23](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) |
+| 1885 | 152 | 17 domów. 135 ewangelików, 17 katolików. [30](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) |
+| 1895 | 174 | 14 domów. 124 ewangelików, 50 katolików. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) |
+| 1905 | 166 | 13 domów. 97 ewangelików, 69 katolików. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) |
+| 1910 | 142 | 21 domów. 135 osób mówiło po niemiecku, 7 po polsku. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65/mode/1up) |
+| 1925 | 315 | 252 ewangelików, 62 katolików. [41](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html) |
+| 1947 | 36 rodzin | W tym jedna ukraińska. [44](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) |
+| 2002 | 149 | Spis powszechny. [2](https://www.polskawliczbach.pl/wies_Stolczno) |
+| 2021 | 174 | Spis powszechny. [2](https://www.polskawliczbach.pl/wies_Stolczno) |
+
+### Imiona i nazwiska
+
+**Peter i Nyclause Trebenitz** — pierwsi właściciele, 1356 rok
+
+**Balthasar Weidelstedt, Petrus i Christophorus Klamanowie** — szlachta w 1570 roku
+
+**Marunia, Piotrowa i Balcerowa Wedelsztedzina** — płaciły podatek w 1648 roku
+
+**Franziska Albertina von Somnitz** — właścicielka w XVIII wieku
+
+**Gotthilf Leopold Krieger** — właściciel w 1827 roku
+
+**Caroline Konarska, z domu Schulz** — córka owczarza, 1842 rok
+
+**Remmert** — właściciel majątku w XIX wieku
+
+**Friedrich Riebeling** — podoficer ranny w 1866 roku
+
+**Furbach** — nadleśniczy, właściciel i urzędnik
+
+**Stefan Miszczuk** — sołtys, który zaczął sprzątać park
+
+### Gdzie szukać śladów rodziny?
+
+W niemieckich wykazach szukaj zestawu *Stolzenfelde, Kreis Schlochau*. Wsi o tej nazwie było kilka, także w Nowej Marchii i w Prusach Wschodnich. W polskich papierach są Stotfeldt i Sztotfeld. [31](https://www.digitale-sammlungen.de/de/view/bsb11523042?page=55)
+
+Urząd stanu cywilnego był na miejscu, także dla Krępska i Pawłówka. [24](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) Obie parafie, katolicka i ewangelicka, były w 1910 roku w Człuchowie, po niemiecku Schlochau. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65/mode/1up) Wcześniej ewangelicy należeli do Bińcza, po niemiecku Bärenwalde. [10](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=365)
+
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [57](https://adamzorib.github.io/czarne/przodkowie.html)
+
+### Co warto odnaleźć w domowych zbiorach?
+
+Zdjęcia dworu i parku sprzed porządków i po nich. Numery gazetki „Nieuk”. Nagrania kabaretu. Zdjęcia klasowe, może nawet tej piątej klasy z krową. I wspomnienia pierwszych powojennych rodzin.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek ze Stołcznem. Możesz przełączać polskie i niemieckie podpisy.
+
+### Stołczno (Stolzenfelde)
+
+Dwór i wieś przy skrzyżowaniu szos. [38](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+
+### Dobojewo (Friedrichshof)
+
+Dawny folwark Ellerbruch. Nowa nazwa jest z 1841 roku. [15](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=634) [40](https://pl.wikipedia.org/wiki/Dobojewo_(wojew%C3%B3dztwo_pomorskie))
+
+### Krępsk (Kramsk)
+
+W 1570 roku Stołczno należało do tutejszej parafii. [5](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n246/mode/1up) Ma [własną kronikę](https://adamzorib.github.io/krepsk/).
+
+### Peterhof (Peterhof)
+
+Tu w 1885 roku spadł grad i uderzył piorun. [29](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_134_137905/page/n1/mode/1up)
+
+### Pawłówko (Pagelkau)
+
+Miało w Stołcznie pocztę i urząd stanu cywilnego. [26](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=338) [24](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403)
+
+### Gwieździn (Förstenau)
+
+W 1948 roku siedziba gminy, do której należało Stołczno. [43](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) Ma [własną kronikę](https://adamzorib.github.io/gwiezdzin/).
+
+### Jezioro Krępsko (Kramsker See)
+
+Leży kilka kilometrów na zachód od wsi. [38](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+
+### Do Człuchowa (nach Schlochau)
+
+W 1885 roku wóz pocztowy jechał stamtąd do Stołczna 55 minut. [28](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=841)
+
+**Kroniki okolicy** [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Łoża](https://adamzorib.github.io/loza/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+
+## Spacer po Stołcznie z mapy
+
+Mapa z 1935 roku. Zaczynamy na skrzyżowaniu, obchodzimy dwór i wieś, a kończymy na drodze do Dobojewa.
+
+### Skrzyżowanie (Kreuzung)
+
+Szosa z Człuchowa do Rzeczenicy spotyka się tu z drogą do Krępska. [38](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+
+### Park (Gutspark)
+
+Dwa hektary, które mieszkańcy porządkowali dwa lata. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417) [38](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+
+### Dwór (Gut)
+
+Podwórze otoczone budynkami. [38](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+
+### Rząd domów (Häuserreihe)
+
+Domy przy drodze na północny wschód. [38](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+
+### Zagrody przy szosie (zu Stolzenfelde)
+
+Pojedyncze gospodarstwa po drodze do Rzeczenicy. [38](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+
+### Droga do Krępska (Weg nach Kramsk)
+
+Tędy w 1898 roku szli najpewniej wyborcy z Krępska. [34](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23) [38](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+
+### Dobojewo (Friedrichshof)
+
+Długi rząd zagród na południe od Stołczna. [38](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+
+## Stolzenfelde im Kreis Schlochau
+
+Stołczno, bis 1945 Stolzenfelde, wurde am 15. September 1356 von Hochmeister Winrich von Kniprode an Peter und Nyclause Trebenitz verliehen: 64 Hufen gegen zwei Plattendienste. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1570 teilten sich Balthasar Weidelstedt und zwei Klamans das Gut. [5](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n246/mode/1up)
+
+1841 erhielt das Vorwerk Ellerbruch den Namen Friedrichshof. [15](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=634) Seit 1874 war Stolzenfelde Sitz eines Standesamts, auch für Kramsk und Pagelkau. [24](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) Am 3. September 1884 wurde die Telegraphenstelle eröffnet. [27](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=762)
+
+Einwohner: 197 im Jahr 1868, 152 im Jahr 1885, 174 im Jahr 1895, 142 im Jahr 1910, 315 im Jahr 1925. [23](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) [30](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65/mode/1up) [41](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html)
+
+Zur Familienforschung: Standesamt Stolzenfelde, beide Kirchspiele Schlochau, früher Filiale von Bärenwalde. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65/mode/1up) [10](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=365)
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [Stołczno, Wikipedia](https://pl.wikipedia.org/wiki/Sto%C5%82czno) · PL  
+   Współrzędne i numer PRNG 131471, gmina, sołectwo, wieś szlachecka w XVI w., gromada Stołczno. — Opracowanie wtórne · odczyt XII 2026
+
+2. [Wieś Stołczno, polskawliczbach.pl](https://www.polskawliczbach.pl/wies_Stolczno) · PL  
+   Ludność w spisach 2002 i 2021 oraz w 2025 r.; dane GUS. — Opracowanie wtórne · odczyt XII 2026
+
+3. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 54](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 70 (obraz 92): przywilej wielkiego mistrza Winricha von Kniprode dla Petera i Nyclause Trebenitz, Tuchola, 15 IX 1356. — Odczyt ze skanu · XII 2026
+
+4. [S. Kujot, Kto założył parafie w dzisiejszej dyecezyi chełmińskiej, cz. 1, 1903](https://polona.pl/preview/0a632ebf-f34e-430a-9ec3-66e1595dda70) · PL  
+   S. 315–316 (obrazy 321–322): autor nie zna jeszcze krzyżackiego przywileju dla majątku Stolzenfelde. — Odczyt ze skanu · XII 2026
+
+5. [A. Baranowski, Źródła dziejowe XXIII: Prusy Królewskie, rejestr poborowy 1570](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n246/mode/1up) · ŁAC  
+   S. 227, „Stoltzenfelda”: trzech szlachciców, 60 łanów, jeden folwark spalony. — Odczyt ze skanu · XII 2026
+
+6. [L. von Ledebur, Adelslexicon der preussischen Monarchie, t. I](https://www.digitale-sammlungen.de/de/view/bsb10428748?page=452) · DE  
+   S. 438, hasło Klemann: srebrny jeleń w błękitnym polu; „Besassen Stolzenfelde (Schlochau)”. — Odczyt ze skanu · XII 2026
+
+7. [Documenta Capitaneatus Slochoviensis, Fontes 28, 1935, nr 144](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · PL  
+   S. 163 (obraz 185): Człuchów, 15 VIII 1696, szlachta prosi o pastwisko i leżące drewno z puszczy; „Wies Stoltenfeld”, Friedrich Murung. — Odczyt ze skanu · XII 2026
+
+8. [Stołczno – dawny kościół ewangelicki (dom modlitwy), atlas poewangelicku.pl, 2026](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno.html) · PL  
+   Zestawienie wiadomości o zborze, taryfach z 1648 i 1717 r., właścicielach i ludności; podaje swoje źródła. — Opracowanie wtórne · odczyt XII 2026
+
+9. [M. Bär, Der Adel und der adlige Grundbesitz in Polnisch-Preußen, 1911, nr 1364](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/141) · DE  
+   S. 130: „Stolzenfelde, Kr. Schlochau” – właściciele z ksiąg hipotecznych, von Weiher, von Somnitz, od 1779 Krüger. — Odczyt ze skanu · XII 2026
+
+10. [J. F. Goldbeck, Volständige Topographie des Königreichs Preussen, cz. II, 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=365) · DE  
+   S. 217: wieś szlachecka i folwark z kościołem luterańskim, filią Bińcza, 25 dymów. — Odczyt ze skanu · XII 2026
+
+11. [F. L. von Schroetter, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, ark. XIV, 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
+   Stolzenfelde z wiatrakiem i browarem („Brauerey”). — Odczyt ze skanu · XII 2026
+
+12. [Spis abiturientów gimnazjum w Elblągu 1803–1882](https://www.digitale-sammlungen.de/de/view/bsb11490856?page=8) · DE  
+   S. 6: Gotthilf Leopold Krieger, ur. 3 XI 1804 w Stolzenfelde. — Odczyt ze skanu · XII 2026
+
+13. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
+   Spis prenumeratorów: „Herr Gutsbesitzer und Justizrath Krieger zu Stolzenfelde”. — Tekst rozpoznany maszynowo · XII 2026
+
+14. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des Preussischen Staats, t. 4](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=398) · DE  
+   Nr 7210: wieś, własność szlachecka, filia Bińcza, 139 dusz, poczta Człuchów. — Tekst rozpoznany maszynowo · XII 2026
+
+15. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1841](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=634) · DE  
+   S. 276: folwark Ellerbruch otrzymuje nazwę Friedrichshof, 4 IX 1841. — Odczyt ze skanu · XII 2026
+
+16. [Oeffentlicher Anzeiger, dodatek do Amtsblatt der Kgl. Regierung zu Marienwerder, 1842](https://www.digitale-sammlungen.de/de/view/bsb10014914?page=313) · DE  
+   S. 123, ogłoszenie 16: Caroline Schulz, córka owczarza z Clausfelde, żona Andreasa Konarskiego, wyłącza wspólność majątkową. — Odczyt ze skanu · XII 2026
+
+17. [Oeffentlicher Anzeiger, dodatek do Amtsblatt der Kgl. Regierung zu Marienwerder, 1843](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=96) · DE  
+   S. 42, ogłoszenie 27: Remmert szuka nauczycielki dla dwojga dzieci. — Odczyt ze skanu · XII 2026
+
+18. [Wykaz miejscowości rejencji kwidzyńskiej, 1847](https://www.digitale-sammlungen.de/de/view/bsb11416184?page=126) · DE  
+   32 domy i 223 mieszkańców. — Tekst rozpoznany maszynowo · XII 2026
+
+19. [Königlich Preußischer Staats-Anzeiger, 1852](https://www.digitale-sammlungen.de/de/view/bsb10486464?page=318) · DE  
+   S. 1200: cztery listy zastawne skradzione w pociągu między Gdańskiem a Bydgoszczą, pierwszy „Nr. 9. Stolzenfelde über 800 Rthlr.”. — Odczyt ze skanu · XII 2026
+
+20. [Unieważnienie skradzionych listów zastawnych, ogłoszenie z 1857](https://www.digitale-sammlungen.de/de/view/bsb10694689?page=236) · DE  
+   Wyrok z 11 VI 1857. — Tekst rozpoznany maszynowo · XII 2026
+
+21. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1865](https://www.digitale-sammlungen.de/de/view/bsb10014937?page=228) · DE  
+   S. 196: wolna posada nauczyciela; patron szkoły Remmert mieszka w Neu-Schlochau. — Odczyt ze skanu · XII 2026
+
+22. [Lista strat armii pruskiej, 1866](https://www.digitale-sammlungen.de/de/view/bsb10000677?page=638) · DE  
+   S. 30: podoficer Friedrich Riebeling ze Stolzenfelde, 3. kompania, lekko ranny. — Odczyt ze skanu · XII 2026
+
+23. [J. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) · DE  
+   S. 144–145, nr 307: majątek rycerski, 7187,30 morgi magdeburskiej, 39 budynków, 197 mieszkańców, 230 talarów podatku gruntowego. — Odczyt ze skanu · XII 2026
+
+24. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) · DE  
+   S. 3 wykazu, nr 20: okręg stanu cywilnego Stolzenfelde, urzędnik Furbach. — Odczyt ze skanu · XII 2026
+
+25. [Karte des Deutschen Reiches 1:100 000, ark. 160 Friedland i. Westpr., pomiar z 1874 r. z uzupełnieniami, druk bez daty](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg) · MAPA  
+   Stolzenfelde przy szosie, wiatrak, cegielnia; Friedrichshof z własną cegielnią. — Odczyt ze skanu · XII 2026
+
+26. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1881](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=338) · DE  
+   S. 102, ogłoszenie 26: agencja pocztowa w Stolzenfelde przejmuje kilkanaście miejscowości. — Odczyt ze skanu · XII 2026
+
+27. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1884](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=762) · DE  
+   S. 260, ogłoszenie 10: 3 IX 1884 otwarto w Stolzenfelde telegraf przy agencji pocztowej. — Odczyt ze skanu · XII 2026
+
+28. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1885](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=841) · DE  
+   Rozkład kariolki: Człuchów 7.45, Stolzenfelde 8.40, Stegers 10.05. — Tekst rozpoznany maszynowo · XII 2026
+
+29. [Thorner Presse, 1885, nr 134](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_134_137905/page/n1/mode/1up) · DE  
+   Doniesienie z Człuchowa z 9 VI: grad w Peterhofie koło Stolzenfelde. — Odczyt ze skanu · XII 2026
+
+30. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) · DE  
+   S. 164–165, obszar dworski nr 137: 17 domów, 28 gospodarstw, 152 mieszkańców. — Odczyt ze skanu · XII 2026
+
+31. [Słownik geograficzny Królestwa Polskiego, t. XII, 1892, hasło Sztotfeld](https://www.digitale-sammlungen.de/de/view/bsb11523042?page=55) · PL  
+   S. 51: dobra rycerskie, poczta, szkoła z 57 dziećmi, cegielnia, wiatrak, mleczarnia, podatki z 1648 i 1717 r. — Odczyt ze skanu · XII 2026
+
+32. [A. Harnoch, Chronik und Statistik der evangelischen Kirchen in den Provinzen Ost- und Westpreussen, 1890](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n274/mode/1up) · DE  
+   S. 505: kościoły w Clausfelde i Stolzenfelde rozebrane w tym stuleciu, w Stolzenfelde zostały dwa dzwony. — Odczyt ze skanu · XII 2026
+
+33. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) · DE  
+   S. 162–163, obszar dworski nr 137: 14 domów, 26 gospodarstw, 174 mieszkańców. — Odczyt ze skanu · XII 2026
+
+34. [Stenographische Berichte des Preußischen Hauses der Abgeordneten, druk nr 114, 1899](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23) · DE  
+   S. 2283: protest wyborczy; duży Krępsk przyłączono do małego Stołczna. — Odczyt ze skanu · XII 2026
+
+35. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) · DE  
+   S. 116–117, obszar dworski nr 139: 13 domów, 166 mieszkańców, wyznanie i język. — Odczyt ze skanu · XII 2026
+
+36. [Gemeindelexikon für den Regierungsbezirk Marienwerder, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65/mode/1up) · DE  
+   S. 56–57, obszar dworski nr 139: 21 domów, 142 mieszkańców, parafie i urząd stanu cywilnego. — Odczyt ze skanu · XII 2026
+
+37. [Spis szkół ludowych w Prusach, 1927, rejencja Schneidemühl](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up) · DE  
+   S. 78, nr 421: szkoła ewangelicka, jedna klasa, 44 dzieci. — Odczyt ze skanu · XII 2026
+
+38. [Meßtischblatt 1:25 000, ark. 2269 Förstenau, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) · MAPA  
+   Dwór („Gut”) z parkiem przy skrzyżowaniu szos, rząd domów, rozrzucone zagrody „zu Stolzenfelde”. — Odczyt ze skanu · XII 2026
+
+39. [T. Le Tissier, SS-Charlemagne: The 33rd Waffen-Grenadier Division of the SS, 2010](https://archive.org/details/33rd-waffen-grenadier-division) · DE  
+   Ok. s. 30: 24 II 1945 sztab 32. Dywizji Piechoty w Stolzenfelde. — Tekst rozpoznany maszynowo · XII 2026
+
+40. [Dobojewo, Wikipedia](https://pl.wikipedia.org/wiki/Dobojewo_(wojew%C3%B3dztwo_pomorskie)) · PL  
+   Dawny Friedrichshof. — Opracowanie wtórne · odczyt XII 2026
+
+41. [Stołczno – cmentarz ewangelicki, atlas poewangelicku.pl, 2026](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html) · PL  
+   Kataster z 1773 r., karta cmentarza z 1992 r., dzwony, spis z 1925 r. — Opracowanie wtórne · odczyt XII 2026
+
+42. [Stołczno – drugi cmentarz ewangelicki, atlas poewangelicku.pl, 2026](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz-2.html) · PL  
+   Leśny cmentarz z końca XIX w.; w 1992 r. 23 mogiły. — Opracowanie wtórne · odczyt XII 2026
+
+43. [Szczeciński Dziennik Wojewódzki 1948, nr 13](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) · PL  
+   Stołczno w gminie wiejskiej Gwieździn. — Tekst rozpoznany maszynowo · XII 2026
+
+44. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+   S. 237, tabela 1 (stan na 14 IX 1947): Stołczno, 35 rodzin pozostałych i 1 ukraińska. — Odczyt ze skanu · XII 2026
+
+45. [Dziennik Urzędowy WRN w Koszalinie 1954, nr 17](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) · PL  
+   Utworzenie gromady Stołczno: Stołczno, Krępsk i Pawłówko. — Tekst rozpoznany maszynowo · XII 2026
+
+46. [Dziennik Urzędowy WRN w Koszalinie 1961, nr 14](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) · PL  
+   Zniesienie gromady Stołczno i włączenie jej do gromady Chrząstowo. — Tekst rozpoznany maszynowo · XII 2026
+
+47. [Głos Słupski, nr 128, V 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69863) · PL  
+   Zdjęcie: piąta klasa ze Stołczna na lekcji rysunku rysuje krowę. — Tekst rozpoznany maszynowo · XII 2026
+
+48. [Głos Pomorza, I 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898) · PL  
+   Spór rolników z Krępska, Kołdowa i Stołczna z PGR Wyczechy o cenę ziemniaków. — Tekst rozpoznany maszynowo · XII 2026
+
+49. [Dziennik Człuchowski, nr 14, 6 IV 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67580) · PL  
+   Ponad trzydziestu gimnazjalistów szuka wnyków w lesie. — Tekst rozpoznany maszynowo · XII 2026
+
+50. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, nr 45, 9 XI 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618) · PL  
+   Kabaret dziecięcy „Nie w sosie” ze Stołczna. — Tekst rozpoznany maszynowo · XII 2026
+
+51. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 25 X 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) · PL  
+   „Nieuk i Nie w sosie”: szkoła w Stołcznie, gazetka, kabaret, porozumienie trzech szkół. — Tekst rozpoznany maszynowo · XII 2026
+
+52. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 XI 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74592) · PL  
+   Kurs komputerowy dla rodziców w szkole w Stołcznie. — Tekst rozpoznany maszynowo · XII 2026
+
+53. [Dziennik Człuchowski, 4 VII 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535) · PL  
+   Czwartoklasiści ze Stołczna przez 10 miesięcy obserwowali las i zajęli drugie miejsce. — Tekst rozpoznany maszynowo · XII 2026
+
+54. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 IX 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576) · PL  
+   Dożynki gminne w parku w Stołcznie. — Tekst rozpoznany maszynowo · XII 2026
+
+55. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 VII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417) · PL  
+   Mieszkańcy przez dwa lata porządkowali dwuhektarowy park. — Tekst rozpoznany maszynowo · XII 2026
+
+56. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 X 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82461) · PL  
+   Ostatnia nitka gminnego wodociągu: 2800 m do sześciu gospodarstw. — Tekst rozpoznany maszynowo · XII 2026
+
+57. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+   Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1356–1696 znamy z wydań drukowanych, nie z oryginałów. „Dumne pole” to nasze tłumaczenie nazwy, żadne źródło jej nie wyjaśnia. W Niemczech i Prusach było kilka miejscowości Stolzenfelde. Wybieraliśmy tylko wiadomości z powiatu człuchowskiego. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).

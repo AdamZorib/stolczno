@@ -322,7 +322,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Ile osób mieszkało w Stołcznie?
 
-*Do 1910 roku majątek z wsią, w 1925 roku gmina wiejska, od 2002 roku wieś*
+*Do 1910 roku majątek z wsią, w latach 1925–1939 gmina wiejska, od 2002 roku wieś*
 
 | Rok | Osoby | Co policzono |
 |---|---|---|

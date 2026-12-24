@@ -178,7 +178,7 @@ Fragment protestu w druku pruskiego sejmu. [44](https://www.digitale-sammlungen
 
 ### Nowe zagrody
 
-W 1910 roku w Stołcznie mieszkały 142 osoby, w 1925 roku już 315. [47](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65/mode/1up) [53](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html) Na mapie z 1935 roku na polach daleko od dworu stoją pojedyncze zagrody. [49](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Majątek podzielono wtedy na działki i powstało kilkanaście gospodarstw. [3](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-stolczno.html)
+W 1910 roku w Stołcznie mieszkały 142 osoby, w 1925 roku już 315, a w 1939 roku 351. [47](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65/mode/1up) [53](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html) [76](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Tylu nie naliczono ani przedtem, ani potem. Na mapie z 1935 roku na polach daleko od dworu stoją pojedyncze zagrody. [49](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Majątek podzielono wtedy na działki i powstało kilkanaście gospodarstw. [3](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-stolczno.html)
 
 ![Zagrody „zu Stolzenfelde”](assets/mapa1935.webp)
 
@@ -292,9 +292,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1903** — Spis majątku: 886 owiec i 52 konie. [45](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up)
 
-**1925** — 315 mieszkańców, najwięcej w spisach. [53](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html)
-
 **1927** — Szkoła ma 44 uczniów. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+
+**1939** — 351 mieszkańców, najwięcej w spisach. [76](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
 **I 1945** — Ostatnia wiadomość o Robercie Schewe. [51](https://archive.org/details/vc-vermiss)
 
@@ -336,6 +336,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 166 | 13 domów. 97 ewangelików, 69 katolików. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) |
 | 1910 | 142 | 21 domów. 135 osób mówiło po niemiecku, 7 po polsku. [47](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65/mode/1up) |
 | 1925 | 315 | 252 ewangelików, 62 katolików. [53](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html) |
+| 1933 | 310 | Spis powszechny. Cała gmina. [76](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 351 | Najwięcej w znanych spisach. Cała gmina. [76](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1947 | 36 rodzin | W tym jedna ukraińska. [56](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) |
 | 2002 | 149 | Spis powszechny. [2](https://www.polskawliczbach.pl/wies_Stolczno) |
 | 2021 | 174 | Spis powszechny. [2](https://www.polskawliczbach.pl/wies_Stolczno) |
@@ -372,7 +374,7 @@ W niemieckich wykazach szukaj zestawu *Stolzenfelde, Kreis Schlochau*. Wsi o t
 
 Urząd stanu cywilnego był na miejscu, także dla Krępska i Pawłówka. [32](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) Obie parafie, katolicka i ewangelicka, były w 1910 roku w Człuchowie, po niemiecku Schlochau. [47](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65/mode/1up) Wcześniej ewangelicy należeli do Bińcza, po niemiecku Bärenwalde. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=365)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [76](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [77](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -687,7 +689,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 75. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) · DE  
    S. 490–491, nr 173 „Stolzenfelde”: 293 osoby, 23 domy, w tym Friedrichshof 107 osób w 7 domach; w 1867 roku razem 299 osób. — Odczyt ze skanu · XII 2026
 
-76. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+76. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Stolzenfelde: 1925: 216, 1933: 310, 1939: 351. — Sprawdzono ze źródłem · XII 2026
+
+77. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu

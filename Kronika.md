@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Budować grody albo je burzyć
 
-Stołczno leży w gminie Człuchów, przy drodze krajowej numer 25, na skrzyżowaniu z drogą do Krępska. [1](https://pl.wikipedia.org/wiki/Sto%C5%82czno) Do 1945 roku nazywało się Stolzenfelde. Można to przetłumaczyć jako „dumne pole”.
+Stołczno leży w gminie Człuchów, przy drodze krajowej numer 25, na skrzyżowaniu z drogą do [Krępska](https://adamzorib.github.io/krepsk/). [1](https://pl.wikipedia.org/wiki/Sto%C5%82czno) Do 1945 roku nazywało się Stolzenfelde. Można to przetłumaczyć jako „dumne pole”.
 
 ### Peter i Nyclause
 
@@ -116,7 +116,7 @@ Ponad dwadzieścia lat później Remmert szukał nauczyciela do wiejskiej szkoł
 
 ### Podoficer Riebeling
 
-3 lipca 1866 roku w bitwie pod Sadową lekko ranny został podoficer Friedrich Riebeling ze Stołczna. [29](https://www.digitale-sammlungen.de/de/view/bsb10000677?page=638) Dwa lata później wieś miała 197 mieszkańców. [30](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up)
+3 lipca 1866 roku w bitwie pod Sadową lekko ranny został podoficer Friedrich Riebeling ze Stołczna. [29](https://www.digitale-sammlungen.de/de/view/bsb10000677?page=638) W grudniu 1871 roku w Stołcznie mieszkało 186 osób, a w majątku Friedrichshof 107. [69](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504)
 
 ## 1871–1918 · Kartka do Patagonii
 
@@ -316,7 +316,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1818 | 139 | 29 dymów. [17](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=398) [9](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno.html) |
 | 1847 | 223 | 32 domy. [24](https://www.digitale-sammlungen.de/de/view/bsb11416184?page=126) |
-| 1868 | 197 | 17 domów. 171 ewangelików, 26 katolików. [30](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) |
+| przed 1867 | 197 | 17 domów. 171 ewangelików, 26 katolików. Druk z 1868 roku. [30](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) |
+| 1867 | 299 | Cały obszar dworski, razem z majątkiem Friedrichshof. [69](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
+| 1871 | 186 | Samo Stołczno, 16 domów. Z majątkiem Friedrichshof 293 osoby w 23 domach. [69](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
 | 1885 | 152 | 17 domów. 135 ewangelików, 17 katolików. [37](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) |
 | 1895 | 174 | 14 domów. 124 ewangelików, 50 katolików. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) |
 | 1905 | 166 | 13 domów. 97 ewangelików, 69 katolików. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) |
@@ -358,7 +360,7 @@ W niemieckich wykazach szukaj zestawu *Stolzenfelde, Kreis Schlochau*. Wsi o t
 
 Urząd stanu cywilnego był na miejscu, także dla Krępska i Pawłówka. [31](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) Obie parafie, katolicka i ewangelicka, były w 1910 roku w Człuchowie, po niemiecku Schlochau. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65/mode/1up) Wcześniej ewangelicy należeli do Bińcza, po niemiecku Bärenwalde. [13](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=365)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [69](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [70](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -400,7 +402,7 @@ Leży kilka kilometrów na zachód od wsi. [46](http://maps.mapywig.org/m/German
 
 W 1885 roku wóz pocztowy jechał stamtąd do Stołczna 55 minut. [35](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=841)
 
-**Kroniki okolicy** [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Łoża](https://adamzorib.github.io/loza/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Krępsk](https://adamzorib.github.io/krepsk/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Stołcznie z mapy
 
@@ -440,7 +442,7 @@ Stołczno, bis 1945 Stolzenfelde, wurde am 15. September 1356 von Hochmeister Wi
 
 1841 erhielt das Vorwerk Ellerbruch den Namen Friedrichshof. [21](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=634) Seit 1874 war Stolzenfelde Sitz eines Standesamts, auch für Kramsk und Pagelkau. [31](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) Am 3. September 1884 wurde die Telegraphenstelle eröffnet. [34](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=762)
 
-Einwohner: 197 im Jahr 1868, 152 im Jahr 1885, 174 im Jahr 1895, 142 im Jahr 1910, 315 im Jahr 1925. [30](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) [37](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65/mode/1up) [50](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html)
+Einwohner: 186 im Jahr 1871, 152 im Jahr 1885, 174 im Jahr 1895, 142 im Jahr 1910, 315 im Jahr 1925. [69](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) [37](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65/mode/1up) [50](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html)
 
 Zur Familienforschung: Standesamt Stolzenfelde, beide Kirchspiele Schlochau, früher Filiale von Bärenwalde. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65/mode/1up) [13](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=365)
 
@@ -652,7 +654,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 68. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 X 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82461) · PL  
    Ostatnia nitka gminnego wodociągu: 2800 m do sześciu gospodarstw. — Tekst rozpoznany maszynowo · XII 2026
 
-69. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+69. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) · DE  
+   S. 490–491, nr 173 „Stolzenfelde”: 293 osoby, 23 domy, w tym Friedrichshof 107 osób w 7 domach; w 1867 roku razem 299 osób. — Odczyt ze skanu · XII 2026
+
+70. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu

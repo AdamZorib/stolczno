@@ -144,6 +144,8 @@ Skrótem Zgl. oznaczono dwie cegielnie, w Stołcznie i we Friedrichshofie. [33
 
 3 września 1884 roku w Stołcznie otwarto telegraf. W tym samym numerze dziennika poczta ogłosiła, że kartka do Patagonii kosztuje dziesięć fenigów. [35](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=762)
 
+W 1898 roku ze Stołczna można było już także zadzwonić. Telefon stał na poczcie. Trzy minuty rozmowy z sąsiednią wsią albo z Człuchowem kosztowały 25 fenigów. Drugie tyle płaciło się za przywołanie rozmówcy do aparatu. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+
 ![Patagonia i Stołczno](assets/telegraf1884.webp)
 
 Dwa ogłoszenia poczty z jednego numeru dziennika urzędowego. [35](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=762)
@@ -782,6 +784,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 92. [Die Gemeinde Stolzenfelde im ehemaligen Kreis Schlochau (kopia w archive.org z 21 X 2016)](http://gemeinde.stolzenfelde.kreis-schlochau.de/) · DE  
    Spis z 1925 roku: dwie osady (Friedrichshof i Stolzenfelde), 315 osób, 30 domów. — Opracowanie wtórne · odczyt XII 2026
+
+93. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
+   Wiadomość z września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

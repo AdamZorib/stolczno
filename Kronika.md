@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Budować grody albo je burzyć
 
-Stołczno leży w gminie Człuchów, przy drodze krajowej numer 25, na skrzyżowaniu z drogą do [Krępska](https://adamzorib.github.io/krepsk/). [1](https://pl.wikipedia.org/wiki/Sto%C5%82czno) Do 1945 roku nazywało się Stolzenfelde. Można to przetłumaczyć jako „dumne pole”.
+Stołczno leży w gminie [Człuchów](https://adamzorib.github.io/czluchow/), przy drodze krajowej numer 25, na skrzyżowaniu z drogą do [Krępska](https://adamzorib.github.io/krepsk/). [1](https://pl.wikipedia.org/wiki/Sto%C5%82czno) Do 1945 roku nazywało się Stolzenfelde. Można to przetłumaczyć jako „dumne pole”.
 
 ### Szkielety z nożami
 
@@ -416,7 +416,7 @@ Leży kilka kilometrów na zachód od wsi. [49](http://maps.mapywig.org/m/German
 
 W 1885 roku wóz pocztowy jechał stamtąd do Stołczna 55 minut. [36](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=841)
 
-**Kroniki okolicy** [Krępsk](https://adamzorib.github.io/krepsk/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Krępsk](https://adamzorib.github.io/krepsk/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Człuchów](https://adamzorib.github.io/czluchow/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Stołcznie z mapy
 

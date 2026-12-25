@@ -10,6 +10,8 @@ Stołczno leży w gminie [Człuchów](https://adamzorib.github.io/czluchow/), p
 
 Zanim powstała wieś, przy dzisiejszej szosie chowano zmarłych. Stare wykazy wymieniają kurhan między [Szczytnem](https://adamzorib.github.io/szczytno/) a Stołcznem. Były w nim szkielety z nożami. Leżał na ziemi Szczytna, ale tuż obok. [5](https://polona.pl/preview/cc4867d3-4135-4f9e-a1b8-078921572c3f)
 
+W samym Stołcznie wykaz zabytków wymienia czternaście stanowisk archeologicznych. Cztery to osady z wczesnego średniowiecza. Kurhanu na tej liście nie ma. [78](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+
 ### Peter i Nyclause
 
 15 września 1356 roku w Tucholi wielki mistrz Winrich von Kniprode nadał te ziemie dwóm „wiernym” ludziom, Peterowi i Nyclause Trebenitzowi. Dostali 64 [łany](https://adamzorib.github.io/czarne/slownik.html#lan), każdy połowę. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
@@ -232,6 +234,8 @@ Już we wrześniu 2008 roku na nowej scenie w parku odprawiono mszę i zaczę
 
 Latem 2009 roku, po dwóch latach pracy, były tam alejki, ławki i staw pełen ryb. Rosną tu stare dęby i rzadkie czerwone buki. „Trzeba się wziąć samemu do roboty”, tłumaczył, jak się przekonuje sąsiadów. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417)
 
+Park założono w połowie XIX wieku. W rejestrze zabytków jest od 23 kwietnia 1996 roku. [78](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+
 ### Głosy i ogień
 
 W czerwcu 2003 roku Polacy decydowali, czy wejść do Unii Europejskiej. W Stołcznie głosowało 38,7 procent uprawnionych, najmniej w całej gminie. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74560) W grudniu 2009 roku, przed trzecią w nocy, zapaliły się stodoła i obora. Strażacy uratowali dom. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470)
@@ -243,6 +247,8 @@ Czterej czwartoklasiści przez dziesięć miesięcy obserwowali, jak zmienia si�
 ### Dziś
 
 W październiku 2009 roku kończono budowę wodociągu do sześciu gospodarstw na wybudowaniu. „Nasza studnia wysychała, więc musieliśmy wozić”, opowiadała mieszkanka. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82461) W 2021 roku Stołczno miało 174 mieszkańców. [2](https://www.polskawliczbach.pl/wies_Stolczno) W 1895 roku było ich dokładnie tyle samo. [42](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178)
+
+W lesie leśnictwa Stołczno rosną dwa dęby, które od 2004 roku są pomnikami przyrody. Grubszy ma w obwodzie prawie cztery metry i około dwustu pięćdziesięciu lat. [80](https://bip.ugczluchow.pl/files/file_add/download/15_u314-202101.pdf)
 
 ## Kalendarium
 
@@ -341,6 +347,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1947 | 36 rodzin | W tym jedna ukraińska. [56](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) |
 | 2002 | 149 | Spis powszechny. [2](https://www.polskawliczbach.pl/wies_Stolczno) |
 | 2021 | 174 | Spis powszechny. [2](https://www.polskawliczbach.pl/wies_Stolczno) |
+| 2025 | 162 | Zameldowani na stałe, dane gminy. [79](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
 
 ### Imiona i nazwiska
 
@@ -694,6 +701,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 77. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+78. [Gminny program opieki nad zabytkami w gminie Człuchów na lata 2021–2024, załącznik do uchwały Rady Gminy Człuchów z 23 IV 2021](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) · PL  
+   Wykaz starych domów, cmentarzy i parków oraz 630 stanowisk archeologicznych w całej gminie. Skan, liczby stanowisk policzyliśmy sami. — Sprawdzono ze źródłem · XII 2026
+
+79. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
+   Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
+
+80. [Program ochrony środowiska dla Gminy Człuchów na lata 2020–2023](https://bip.ugczluchow.pl/files/file_add/download/15_u314-202101.pdf) · PL  
+   Tabela 36 na s. 82: pomniki przyrody, ich obwód, wysokość i wiek. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 

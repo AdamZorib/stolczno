@@ -158,7 +158,7 @@ W 1874 roku majątek należał do Furbacha, dawnego nadleśniczego. Od tego ro
 
 ### Seehaferowie
 
-W 1887 roku jedyny nauczyciel, Adam Seehafer, miał pod opieką 57 dzieci. [53](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html) Siedem lat później w progimnazjum w Debrznie uczył się Karl Seehafer ze Stołczna. [41](https://archive.org/details/kpbc.umk.pl.1767_Programm_des_vollberechtiger_1894_001_242986) To najpewniej ktoś z jego rodziny.
+W 1887 roku jedyny nauczyciel, Adam Seehafer, miał pod opieką 57 dzieci. [53](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html) Siedem lat później w progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/) uczył się Karl Seehafer ze Stołczna. [41](https://archive.org/details/kpbc.umk.pl.1767_Programm_des_vollberechtiger_1894_001_242986) To najpewniej ktoś z jego rodziny.
 
 ### Majątek w liczbach
 

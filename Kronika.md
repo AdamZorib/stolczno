@@ -188,12 +188,6 @@ Ogłoszenie o sprzedaży drzew z granicy Stołczna i Pawłówka. [84](https:/
 
 W styczniu 1900 roku Furbach urządził polowanie. Dziesięciu myśliwych zabiło 43 zające i trzy kozły. Najwięcej, trzynaście zajęcy, ustrzelił pan Busch z majątku Zawadda. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_023_260122)
 
-### Majątek w liczbach
-
-W 1903 roku we dworze były 52 konie, 198 sztuk bydła, 886 owiec i 210 świń. Działały gorzelnia, wiatrak i cegielnia. Jako właściciela podano Eugena Furbacha. [46](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) Dawny nadleśniczy o tym nazwisku nie żył już od 1896 roku. [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.015.16456240/page/n4) To pewnie jego syn albo stary wpis.
-
-W 1910 roku w Stołcznie mieszkały 83 kobiety i tylko 59 mężczyzn. Po raz pierwszy w znanych nam spisach katolików było więcej niż ewangelików. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65/mode/1up)
-
 ### Głosować u sąsiada
 
 27 października 1898 roku były prawybory do pruskiego sejmu. Mieszkańcy wybierali elektorów, a ci tydzień później posłów. Krępsk miał 713 mieszkańców, Stołczno 174. Mimo to mieszkańcy Krępska musieli iść głosować do Stołczna. Wyborcy katolickiej partii Centrum napisali do Berlina, że to celowe utrudnienie. Kandydował sam [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat). [45](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
@@ -201,6 +195,12 @@ W 1910 roku w Stołcznie mieszkały 83 kobiety i tylko 59 mężczyzn. Po raz
 ![Protest wyborców](assets/protest1899.webp)
 
 Fragment protestu w druku pruskiego sejmu. [45](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
+
+### Majątek w liczbach
+
+W 1903 roku we dworze były 52 konie, 198 sztuk bydła, 886 owiec i 210 świń. Działały gorzelnia, wiatrak i cegielnia. Jako właściciela podano Eugena Furbacha. [46](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) Dawny nadleśniczy o tym nazwisku nie żył już od 1896 roku. [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.015.16456240/page/n4) To pewnie jego syn albo stary wpis.
+
+W 1910 roku w Stołcznie mieszkały 83 kobiety i tylko 59 mężczyzn. Po raz pierwszy w znanych nam spisach katolików było więcej niż ewangelików. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65/mode/1up)
 
 ## 1918–1945 · Kilkanaście nowych gospodarstw
 
@@ -220,13 +220,13 @@ Falk pracował na poczcie w Stołcznie. W 1925 roku był też przewodniczący
 
 W 1927 roku jeden nauczyciel uczył 44 dzieci w jednej izbie. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
 
-### 24 lutego 1945
-
-Kiedy ruszyło radzieckie uderzenie, w Stołcznie stał sztab niemieckiej 32. Dywizji Piechoty. [51](https://archive.org/details/33rd-waffen-grenadier-division) Rosjanie ominęli broniący się Człuchów. Od strony [Dębnicy](https://adamzorib.github.io/debnica/) szybko przeszli przez Stołczno w kierunku Rzeczenicy. [88](https://archive.org/details/pommern1945eines0000lind) Co przeżyli wtedy mieszkańcy, nie wiemy. Został po nich między innymi leśny cmentarz. W 1992 roku widać było na nim 23 groby. [55](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz-2.html)
-
 ### Robert Schewe
 
 Robert Schewe był robotnikiem rolnym ze Stołczna. Miał 51 lat, kiedy wzięto go do Volkssturmu, ostatniego poboru starszych mężczyzn i chłopców. W styczniu 1945 roku był w Człuchowie. Potem ślad się urywa. Na listach zaginionych nadal go szukano. [52](https://archive.org/details/vc-vermiss)
+
+### 24 lutego 1945
+
+Kiedy ruszyło radzieckie uderzenie, w Stołcznie stał sztab niemieckiej 32. Dywizji Piechoty. [51](https://archive.org/details/33rd-waffen-grenadier-division) Rosjanie ominęli broniący się Człuchów. Od strony [Dębnicy](https://adamzorib.github.io/debnica/) szybko przeszli przez Stołczno w kierunku Rzeczenicy. [88](https://archive.org/details/pommern1945eines0000lind) Co przeżyli wtedy mieszkańcy, nie wiemy. Został po nich między innymi leśny cmentarz. W 1992 roku widać było na nim 23 groby. [55](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz-2.html)
 
 ## Od 1945 · „Trzeba się wziąć samemu do roboty”
 

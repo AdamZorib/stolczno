@@ -78,7 +78,7 @@ Wieś stoi po obu stronach drogi. Na jej skraju podpisano Brauerey, czyli browar
 
 ### Panowie Krieger
 
-W 1804 roku urodził się tu Gotthilf Leopold Krieger, syn właściciela. Skończył szkołę w Elblągu i prawo. W 1827 roku przejął majątek po ojcu i wkrótce potem zmarł. [16](https://www.digitale-sammlungen.de/de/view/bsb11490856?page=8) W 1823 roku pan Krieger ze Stołczna zamówił drukowaną kronikę Krzyżaków. [17](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) W 1835 roku stany powiatu wybrały na deputowanego pana Kriegera ze Stołczna. [19](https://www.digitale-sammlungen.de/de/view/bsb10014907?page=187)
+W 1804 roku urodził się tu Gotthilf Leopold Krieger, syn właściciela. Skończył szkołę w Elblągu i prawo. W 1827 roku przejął majątek po ojcu i wkrótce potem zmarł. [16](https://www.digitale-sammlungen.de/de/view/bsb11490856?page=8) W 1823 roku pan Krieger ze Stołczna zamówił drukowaną kronikę Krzyżaków. [17](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) W 1835 roku stany powiatu wybrały na deputowanego pana Kriegera ze Stołczna. [19](https://www.digitale-sammlungen.de/de/view/bsb10014907?page=187) Był to pewnie ktoś inny z rodziny.
 
 ### Szkoła i chlew
 
@@ -201,6 +201,8 @@ Fragment protestu w druku pruskiego sejmu. [45](https://www.digitale-sammlungen
 ### Majątek w liczbach
 
 W 1903 roku we dworze były 52 konie, 198 sztuk bydła, 886 owiec i 210 świń. Działały gorzelnia, wiatrak i cegielnia. Jako właściciela podano Eugena Furbacha. [46](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) Dawny nadleśniczy o tym nazwisku nie żył już od 1896 roku. [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.015.16456240/page/n4) To pewnie jego syn albo stary wpis.
+
+W nocy na 23 lutego 1903 roku wichura przewróciła całą oborę we Friedrichshofie, dzisiejszym Dobojewie. Dwie sztuki bydła zginęły od razu. Pięć było tak rannych, że nie dawano im szans. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_049_164144/page/n4)
 
 W 1910 roku w Stołcznie mieszkały 83 kobiety i tylko 59 mężczyzn. Po raz pierwszy w znanych nam spisach katolików było więcej niż ewangelików. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65/mode/1up)
 
@@ -335,6 +337,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **27 X 1898** — Krępsk głosuje w Stołcznie. [45](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
 
 **1903** — Spis majątku: 886 owiec i 52 konie. [46](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up)
+
+**23 II 1903** — Wichura przewraca oborę w Dobojewie. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_049_164144/page/n4)
 
 **1927** — Szkoła ma 44 uczniów. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
 
@@ -787,6 +791,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 93. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
    Wiadomość z września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
+
+94. [„Die Presse”, Toruń, nr 49, 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_049_164144/page/n4) · DE  
+   Wiadomość z Człuchowa z 23 lutego: wichura przewraca oborę — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

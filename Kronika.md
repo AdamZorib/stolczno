@@ -174,6 +174,16 @@ W 1874 roku majątek należał do Furbacha, dawnego nadleśniczego. Od tego ro
 
 W 1887 roku jedyny nauczyciel, Adam Seehafer, miał pod opieką 57 dzieci. [54](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html) Siedem lat później w progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/) uczył się Karl Seehafer ze Stołczna. [41](https://archive.org/details/kpbc.umk.pl.1767_Programm_des_vollberechtiger_1894_001_242986) To najpewniej ktoś z jego rodziny. W styczniu 1916 roku nauczyciel Seehafer ze Stołczna dostał odznaczenie, orła Orderu Hohenzollernów. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FDPGYOUJAWFLMYRGZ3PCAGA6FX7MTYNS?issuepage=1) Imienia nie podano. Jeśli to Adam, uczył tu co najmniej 29 lat.
 
+### Jaromierz na kawałki
+
+Pobliski Jaromierz, po niemiecku Clausfelde, był majątkiem. Latem 1890 roku dzielono go na działki. W sierpniu Emil Salomon z Gdańska ogłosił dalszy ciąg: w niedzielę 17 sierpnia o wpół do czwartej po południu i w następne niedziele. Działki miały być każdej wielkości i w każdej cenie, także na kredyt. [125](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_185_232228/page/n7)
+
+![„Parzellirungs-Anzeige!”](assets/u_parcele1890.webp)
+
+Ogłoszenie o dalszym podziale majątku Clausfelde, dziś Jaromierz. Niedziela, 17 sierpnia 1890 roku, wpół do czwartej. [125](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_185_232228/page/n7)
+
+We wrześniu 1892 roku właściciel, von Hertzberg, wciąż szukał kupców na trzysta mórg, na gospodarstwa po 20–120 mórg i na cegielnię z dużym złożem gliny. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VUNEOR2YCWDQ434J3B3WD2VG66CHYGMC?issuepage=7) Dwa lata później sprzedawał ostatni kawałek, 150 mórg przy szosie, bo się przeprowadzał. Zgadzał się na każdą cenę, którą da się przyjąć. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FMWKCC6A2EDSDRSW4LYSL57Z7HYHIRT3?issuepage=4) Kto kupił działki, nie wiemy.
+
 ### Droga z Przechlewa
 
 W grudniu 1892 roku, w sobotę, mocno padał śnieg. Robotnik Körn z Dobojewa poszedł mimo to do [Przechlewa](https://adamzorib.github.io/przechlewo/). Zatrzymał się tam na trochę i późno ruszył z powrotem. Ze zmęczenia zasnął po drodze. W niedzielę rano znaleziono go między Stołcznem a Pawłówkiem, zesztywniałego z zimna. Udało się go ocucić. Był przy nim lekarz, ale po kilku godzinach Körn umarł. [82](https://archive.org/details/dlibra.bibliotekaelblaska.pl.297.28109271/page/n1)
@@ -429,6 +439,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **3 IX 1884** — Otwarcie telegrafu. [35](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=762)
 
 **8 VI 1885** — Grad zabija 38 kur w Peterhofie. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_134_137905/page/n1/mode/1up)
+
+**17 VIII 1890** — Dalszy ciąg sprzedaży działek w Jaromierzu. [125](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_185_232228/page/n7)
 
 **XII 1892** — Robotnik Körn zamarza w drodze z Przechlewa. [82](https://archive.org/details/dlibra.bibliotekaelblaska.pl.297.28109271/page/n1)
 
@@ -1014,6 +1026,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 124. [Deutsche Tageszeitung, 20 VIII 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KBHKGCDCA67S4TJ6XCVUBJJE2HMOIAMP?issuepage=12) · DE  
    S. 12: E. Loescher przyjmie owce z terenów powodzi. — Odczyt ze skanu · XII 2026
+
+125. [„Der Gesellige”, Grudziądz, nr 185, VIII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_185_232228/page/n7) · DE  
+   Ogłoszenie Emila Salomona: majątek Clausfelde dzielony na działki. — Odczyt ze skanu · XII 2026
+
+126. [Berliner Abendpost, 13 IX 1892](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VUNEOR2YCWDQ434J3B3WD2VG66CHYGMC?issuepage=7) · DE  
+   S. 7: ogłoszenie von Hertzberga: reszta majątku, cegielnia i gospodarstwa. — Odczyt ze skanu · XII 2026
+
+127. [Deutsche Tageszeitung, 7 IX 1894](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FMWKCC6A2EDSDRSW4LYSL57Z7HYHIRT3?issuepage=4) · DE  
+   S. 4: ogłoszenie von Hertzberga: ostatnia działka w Clausfelde. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

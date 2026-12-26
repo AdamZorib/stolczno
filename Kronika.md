@@ -372,7 +372,7 @@ W czerwcu 2003 roku, zaraz po ostatnim dzwonku, uczniowie ze Stołczna pojecha
 
 Dworski park to dwa hektary starych drzew. Długo nikt o niego nie dbał. Zarósł po pas i nie było widać nawet stawu. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576) Sołtys Stefan Miszczuk zebrał kilka osób i zaczął sprzątać. Potem przyłączali się inni. Bywało, że pracowało naraz pięćdziesiąt osób. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417)
 
-Już we wrześniu 2008 roku na nowej scenie w parku odprawiono mszę i zaczęły się dożynki całej gminy. Sołtysi stanęli do konkursu „Co sołtys ma pod spodniami”. Dochód z loterii poszedł na leczenie chorego dziecka. O dziewiątej wieczorem na stawie rozbłysła niespodzianka przygotowana przez sołtysa. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576)
+Już we wrześniu 2008 roku na nowej scenie w parku odprawiono mszę i zaczęły się dożynki całej gminy. Sołtysi stanęli do konkursu „Co sołtys ma pod spodniami”. Dochód z loterii poszedł na leczenie chorego dziecka. O dziewiątej wieczorem na stawie rozbłysła niespodzianka przygotowana przez sołtysa. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576) Gospodynie z gminy postawiły na stole gołąbki, klopsy, zapiekanki, pierogi i nadziewanego kurczaka. We wszystkim była kasza. Wójt żartował, że gdyby tak gotowano kaszę w wojsku, „to wszyscy by tam szli na ochotnika”. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576)
 
 Latem 2009 roku, po dwóch latach pracy, były tam alejki, ławki i staw pełen ryb. Rosną tu stare dęby i rzadkie czerwone buki. „Trzeba się wziąć samemu do roboty”, tłumaczył, jak się przekonuje sąsiadów. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417)
 

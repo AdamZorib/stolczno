@@ -188,7 +188,7 @@ Ogłoszenie o sprzedaży drzew z granicy Stołczna i Pawłówka. [84](https:/
 
 11 listopada 1897 roku po południu młócono maszyną parową. Obok stała wielka stodoła pełna snopów żyta. Spaliła się. Pożar zaczął się pewnie od iskry z maszyny. Młocarnia spłonęła razem ze stodołą. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_268_264809/page/n1)
 
-W styczniu 1900 roku Furbach urządził polowanie. Dziesięciu myśliwych zabiło 43 zające i trzy kozły. Najwięcej, trzynaście zajęcy, ustrzelił pan Busch z majątku Zawadda. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_023_260122)
+W styczniu 1900 roku Furbach urządził polowanie. Dziesięciu myśliwych zabiło 43 zające i trzy kozły. Najwięcej, trzynaście zajęcy, ustrzelił pan Busch z majątku Zawadda. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_023_260122) W kwietniu tego samego roku majątek Stołczno ogłosił w gazecie, że ma na sprzedaż trzydzieści kilka metrów sześciennych brzozy. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_089_260188/page/n5)
 
 ### Głosować u sąsiada
 
@@ -197,6 +197,18 @@ W styczniu 1900 roku Furbach urządził polowanie. Dziesięciu myśliwych zabi
 ![Protest wyborców](assets/protest1899.webp)
 
 Fragment protestu w druku pruskiego sejmu. [45](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
+
+### Nauka wykwintnej kuchni
+
+Pod koniec XIX wieku Dobojewo nazywało się Friedrichshof i było osobnym majątkiem. W 1903 roku jako właściciela podano Ernsta Loeschera. [46](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) W lipcu 1898 roku gazeta opisała [zebranie rolników z powiatu](https://adamzorib.github.io/mosiny/#ogiery1898). Wybrano na nim trzy osoby, a wśród nich pana Loeschera z Friedrichshofu. Miały wyszukać w stadninie w Kwidzynie ogiery najlepsze dla okolicy. Te ogiery miały stać w czterech miejscach powiatu, żeby gospodarze mogli tam przyprowadzać klacze. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_173_259231/page/n4) Imienia Loeschera gazeta nie podała.
+
+W październiku 1899 roku ogłoszenie dała pani Loescher, żona właściciela majątku. Szukała uczciwej i pracowitej dziewczyny, najlepiej ze wsi. Dziewczyna miała się u niej uczyć gospodarstwa i wykwintnej kuchni. Nauka miała być bezpłatna. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_237_259481/page/n11) Podobne ogłoszenie ukazało się już latem 1898 roku. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_173_259231/page/n10) Czy ktoś się zgłosił, nie wiemy.
+
+![„Mädchen, a. liebst. vom Lande”](assets/u_loescher1899.webp)
+
+Po polsku: dziewczyna, najlepiej ze wsi. Ogłoszenie pani Loescher z Friedrichshofu, czyli Dobojewa. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_237_259481/page/n11)
+
+Majątki w Stołcznie i w Dobojewie miały też prawo łowić ryby w jeziorach koło Krępska. W grudniu 1900 roku w Gwieździnie odbyło się w tej sprawie zebranie. Stare prawa do łowienia miały zniknąć za pieniądze. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_299_260990/page/n4) Opowiada o tym [kronika Krępska](https://adamzorib.github.io/krepsk/#ryby1900).
 
 ### Majątek w liczbach
 
@@ -265,6 +277,20 @@ W maju 1969 roku piąta klasa miała lekcję rysunku na dworze. Fotograf z ga
 ### Kto pierwszy, ten gorszy
 
 W styczniu 1989 roku rolnicy ze Stołczna, Krępska i [Kołdowa](https://adamzorib.github.io/koldowo/) spierali się z [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) [Wyczechy](https://adamzorib.github.io/wyczechy/). Gorzelnia w [Biskupnicy](https://adamzorib.github.io/biskupnica/) podała cenę ziemniaków dopiero w dniu, w którym zaczęła je skupować. Po kilku dniach cenę zmieniła. Kto przywiózł ziemniaki później, dostawał więcej. Kto się pospieszył, stracił nawet ponad 300 tysięcy złotych. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898) Trzy lata wcześniej brakowało nawozów. W marcu 1986 roku magazyny „świeciły pustkami”, a przed każdą dostawą ustawiała się kolejka. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3598)
+
+### Jogin i pepsi
+
+W lipcu 2000 roku gazeta opisała wyjazd uczniów ze Stołczna. Spędzili pięć dni w Srebrnej Górze, w Górach Sowich. Mogli wejść na górę Szczeliniec, a w Czechach obejrzeli Skalne Miasto. Zjeżdżali też na linie z czterdziestometrowego wiaduktu. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59870)
+
+O zdrowym jedzeniu opowiadał im jogin z Azji. Mówił dwie godziny, łamaną polszczyzną. Jeden z opiekunów powiedział gazecie, że nazajutrz chłopcy nie chcieli już pić pepsi-coli, a chipsy zostały w szafkach. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59870)
+
+### Urodziny wsi
+
+W październiku 2000 roku Stołczno obchodziło 650. urodziny. Świętowało razem z sąsiadami z Krępska i Dobojewa. Dorośli spotkali się na szkolnym boisku. Grali w siatkówkę, rzucali beretem i przeciągali linę. Dzieci bawiły się z mamami w sali gimnastycznej i rysowały „Jesień w Stołcznie”. Na loterii każdy los wygrywał. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935)
+
+Wszystkie trzy wsie zdobyły po czternaście punktów. Zdecydowały dodatkowe zasady i wygrało Stołczno, przed Krępskiem i Dobojewem. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935)
+
+Gazeta napisała, że dwaj bracia Trebnicowie dostali przywilej na 64 włóki w 1350 roku. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) O dwóch Trebenitzach i 64 łanach mówi też dokument, który znamy z druku. Ma on jednak datę 1356. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najpewniej ten sam przywilej. Świętowano więc pewnie o sześć lat za wcześnie.
 
 ### „Nieuk” i „Nie w sosie”
 
@@ -356,6 +382,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **27 X 1898** — Krępsk głosuje w Stołcznie. [45](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
 
+**X 1899** — Pani Loescher z Dobojewa szuka dziewczyny do nauki. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_237_259481/page/n11)
+
 **1903** — Spis majątku: 886 owiec i 52 konie. [46](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up)
 
 **23 II 1903** — Wichura przewraca oborę w Dobojewie. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_049_164144/page/n4)
@@ -377,6 +405,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 1969** — Lekcja rysunku z krową. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69863)
 
 **I 1989** — Spór o cenę ziemniaków. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898)
+
+**VII 2000** — Gazeta opisuje wyjazd uczniów ze Stołczna w góry. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59870)
+
+**X 2000** — Trzy wsie bawią się na urodzinach Stołczna. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935)
 
 **2001** — Ponad trzydziestu gimnazjalistów szuka w lesie sideł. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67580)
 
@@ -824,6 +856,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 96. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 21 wpisów z miejscem Stolzenfelde, Kreis Schlochau, 20 różnych nazwisk z imieniem, 6 ze słowem „tot”. Także z przekręconą nazwą, na przykład Stolpenfelde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+97. [„Der Gesellige”, Grudziądz, nr 173, 27 lipca 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_173_259231/page/n4) · DE  
+   Zebranie rolników powiatu człuchowskiego: Loescher z Friedrichshofu w komisji do wyboru ogierów — Odczyt ze skanu · XII 2026
+
+98. [„Der Gesellige”, Grudziądz, nr 173, 27 lipca 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_173_259231/page/n10) · DE  
+   Ogłoszenie pani Loescher z Friedrichshofu, dziś Dobojewa: dziewczyna do nauki gospodarstwa i wykwintnej kuchni — Odczyt ze skanu · XII 2026
+
+99. [„Der Gesellige”, Grudziądz, nr 237, 8 października 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_237_259481/page/n11) · DE  
+   Ogłoszenie nr 1846: pani Loescher, Friedrichshof koło Stołczna, powiat człuchowski, szuka dziewczyny do bezpłatnej nauki — Odczyt ze skanu · XII 2026
+
+100. [„Der Gesellige”, Grudziądz, nr 89, 18 kwietnia 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_089_260188/page/n5) · DE  
+   Ogłoszenie majątku w Stołcznie, 7 kilometrów od stacji w Człuchowie: brzozy na sprzedaż — Odczyt ze skanu · XII 2026
+
+101. [„Der Gesellige”, Grudziądz, nr 299, 22 grudnia 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_299_260990/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 20 grudnia: kto ma prawo łowić w jeziorach koło Krępska — Odczyt ze skanu · XII 2026
+
+102. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 VII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59870) · PL  
+   Zielona szkoła uczniów ze Stołczna w Srebrnej Górze — Tekst rozpoznany maszynowo · XII 2026
+
+103. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 X 2000, s. 7](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) · PL  
+   Relacja z obchodów 650-lecia Stołczna — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 

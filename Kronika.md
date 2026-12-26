@@ -290,7 +290,7 @@ W maju 1969 roku piąta klasa miała lekcję rysunku na dworze. Fotograf z ga
 
 ### Kto pierwszy, ten gorszy
 
-W styczniu 1989 roku rolnicy ze Stołczna, Krępska i [Kołdowa](https://adamzorib.github.io/koldowo/) spierali się z [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) [Wyczechy](https://adamzorib.github.io/wyczechy/). Gorzelnia w [Biskupnicy](https://adamzorib.github.io/biskupnica/) podała cenę ziemniaków dopiero w dniu, w którym zaczęła je skupować. Po kilku dniach cenę zmieniła. Kto przywiózł ziemniaki później, dostawał więcej. Kto się pospieszył, stracił nawet ponad 300 tysięcy złotych. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898) Trzy lata wcześniej brakowało nawozów. W marcu 1986 roku magazyny „świeciły pustkami”, a przed każdą dostawą ustawiała się kolejka. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3598)
+W styczniu 1989 roku rolnicy ze Stołczna, Krępska i [Kołdowa](https://adamzorib.github.io/koldowo/) spierali się z [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) [Wyczechy](https://adamzorib.github.io/wyczechy/). Gorzelnia w Biskupnicy podała cenę ziemniaków dopiero w dniu, w którym zaczęła je skupować. Po kilku dniach cenę zmieniła. Kto przywiózł ziemniaki później, dostawał więcej. Kto się pospieszył, stracił nawet ponad 300 tysięcy złotych. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898) Trzy lata wcześniej brakowało nawozów. W marcu 1986 roku magazyny „świeciły pustkami”, a przed każdą dostawą ustawiała się kolejka. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3598)
 
 ### Jogin i pepsi
 
@@ -306,6 +306,12 @@ Wszystkie trzy wsie zdobyły po czternaście punktów. Zdecydowały dodatkowe za
 
 Gazeta napisała, że dwaj bracia Trebnicowie dostali przywilej na 64 włóki w 1350 roku. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) O dwóch Trebenitzach i 64 łanach mówi też dokument, który znamy z druku. Ma on jednak datę 1356. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najpewniej ten sam przywilej. Świętowano więc pewnie o sześć lat za wcześnie.
 
+### Szachy i mity
+
+Od września 2000 roku do szkoły w Stołcznie dojeżdżali też czwartoklasiści z [Biskupnicy](https://adamzorib.github.io/biskupnica/). [112](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59933) Działało w niej też koło szachowe. Drużyna wygrała zawody gminy i powiatu, a w półfinale wojewódzkim w Słupsku była trzecia. Opiekunka mówiła, że grają nawet ci, którzy wcale nie są asami w nauce. [113](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
+
+Wiosną 2001 roku dorośli aktorzy amatorzy z Człuchowa zagrali wesołą sztukę o Szewczyku Dratewce, Babie Jadze i smoku. Napisał ją dyrektor szkoły w Stołcznie. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67581) W maju gazeta podała, że piątoklasiści ze Stołczna zajęli pierwsze miejsce w człuchowskim konkursie wiedzy o mitologii. Podzielili się nim ze szkołą z [Rychnów](https://adamzorib.github.io/rychnowy/). [115](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67592)
+
 ### „Nieuk” i „Nie w sosie”
 
 Na początku XXI wieku uczniowie w Stołcznie wydawali gazetkę „Nieuk”. Kabaret „Nie w sosie” grał „Lektury na wesoło”. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618) W 2001 roku ich szkole groziło zamknięcie, tak jak szkołom w Barkowie i Biskupnicy. W lutym 2002 roku dyrektorzy trzech szkół podpisali porozumienie. W Barkowie zostało gimnazjum, w Stołcznie podstawówka z filią w Biskupnicy. Do Stołczna i Biskupnicy chodziło razem 235 uczniów. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
@@ -319,6 +325,10 @@ W lipcu 2001 roku w Krępsku poświęcono dzwon. Ufundowały go dwie niemieck
 ### Wnyki
 
 Wiosną 2001 roku ponad trzydziestu gimnazjalistów przez dwa dni chodziło po lesie z myśliwymi. Szukali wnyków, czyli pętli z drutu, w które łapią się zwierzęta. Znaleźli je. Znaleźli też martwe zwierzęta. Widzieli i żywe: sarny i dzika. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67580)
+
+### Konkurs z Małyszem
+
+W czerwcu 2003 roku, zaraz po ostatnim dzwonku, uczniowie ze Stołczna pojechali na pięć dni na południe. Zobaczyli Wieliczkę, Kraków, zamki w Czorsztynie i Niedzicy. Najważniejszy był letni konkurs skoków w Zakopanem. Skakał Adam Małysz. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74564)
 
 ### Park
 
@@ -337,6 +347,8 @@ W czerwcu 2003 roku Polacy decydowali, czy wejść do Unii Europejskiej. W St
 ### Dziesięć miesięcy w lesie
 
 Czterej czwartoklasiści przez dziesięć miesięcy obserwowali, jak zmienia się las. W 2008 roku zajęli drugie miejsce w konkursie leśników i pojechali nad morze. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535)
+
+Na początku 2009 roku przy szkole działała też szkółka wędkarska. Założyło ją koło wędkarzy z Człuchowa. Chętnych było więcej niż miejsc. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82322)
 
 ### Dziś
 
@@ -432,11 +444,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 2000** — Trzy wsie bawią się na urodzinach Stołczna. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935)
 
+**I 2001** — Gazeta o sukcesie szachistów ze szkoły. [113](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
+
 **2001** — Ponad trzydziestu gimnazjalistów szuka w lesie sideł. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67580)
 
 **VII 2001** — Nowa dzwonnica w Krępsku, wspólne dzieło trzech miejscowości. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
 
 **2002** — Trzy szkoły zawierają porozumienie. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
+
+**VI 2003** — Uczniowie oglądają w Zakopanem skoki Adama Małysza. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74564)
 
 **VII 2008** — Czwartoklasiści wracają znad morza. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535)
 
@@ -923,6 +939,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 111. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 18 XII 1933](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5D2DSINHS6BEJIFEEHUUVZGYLO5BV32A?issuepage=2) · DE  
    s. 2: nowa linia pasa granicznego. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+112. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 6 X 2000, nr 40 (101)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59933) · PL  
+   S. 8: gmina Człuchów łączy klasy w szkołach w Stołcznie, Biskupnicy i Barkowie. — Tekst rozpoznany maszynowo · XII 2026
+
+113. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 I 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) · PL  
+   S. 10: sukces szachistów ze Stołczna. — Tekst rozpoznany maszynowo · XII 2026
+
+114. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 IV 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67581) · PL  
+   S. 8: przedstawienie w Człuchowie według sztuki dyrektora szkoły w Stołcznie. — Tekst rozpoznany maszynowo · XII 2026
+
+115. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 25 V 2001, nr 21 (134)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67592) · PL  
+   S. 2: konkurs wiedzy o mitologii. — Tekst rozpoznany maszynowo · XII 2026
+
+116. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 VII 2003, nr 27 (244)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74564) · PL  
+   S. 7, „Konkurs z Małyszem”: wycieczka szkoły ze Stołczna do Zakopanego. — Tekst rozpoznany maszynowo · XII 2026
+
+117. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 I 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82322) · PL  
+   S. 10: szkółka wędkarska przy szkole w Stołcznie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 

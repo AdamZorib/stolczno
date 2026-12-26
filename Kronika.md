@@ -206,6 +206,10 @@ W nocy na 23 lutego 1903 roku wichura przewróciła całą oborę we Friedrich
 
 W 1910 roku w Stołcznie mieszkały 83 kobiety i tylko 59 mężczyzn. Po raz pierwszy w znanych nam spisach katolików było więcej niż ewangelików. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65/mode/1up)
 
+### Żmija w zielonce
+
+Na początku września 1913 roku gazeta opisała wypadek w majątku Stołczno. Szesnastoletni Schulz był synem karbowego, czyli człowieka, który pilnował robotników w majątku. Wieczorem chciał dać koniom jeść. Nabrał na widły świeżo skoszonej zieleniny i zarzucił ją na ramię. W środku leżała żmija. Ugryzła go w ramię, a ono mocno spuchło. Chłopca zabrano do domu. Był ciężko chory, ale lekarz miał nadzieję, że go uratuje. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_207_168453/page/n5) Czy wyzdrowiał, nie wiemy.
+
 ## 1918–1945 · Kilkanaście nowych gospodarstw
 
 ### Nowe zagrody
@@ -339,6 +343,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1903** — Spis majątku: 886 owiec i 52 konie. [46](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up)
 
 **23 II 1903** — Wichura przewraca oborę w Dobojewie. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_049_164144/page/n4)
+
+**ok. 1 IX 1913** — Żmija gryzie szesnastoletniego Schulza. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_207_168453/page/n5)
 
 **1927** — Szkoła ma 44 uczniów. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
 
@@ -794,6 +800,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 94. [„Die Presse”, Toruń, nr 49, 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_049_164144/page/n4) · DE  
    Wiadomość z Człuchowa z 23 lutego: wichura przewraca oborę — Odczyt ze skanu · XII 2026
+
+95. [„Die Presse”, Toruń, nr 207, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_207_168453/page/n5) · DE  
+   Wiadomość z Człuchowa z 2 września: żmija w zielonce — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

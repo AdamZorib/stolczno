@@ -130,7 +130,7 @@ Jednym z tych dwojga dzieci był pewnie Friedrich Remmert. Zimą 1856 roku ucz
 
 ### Nowa poczta
 
-Od 1881 roku listy do Krępska, [Gwieździna](https://adamzorib.github.io/gwiezdzin/) i Pawłówka szły przez małe Stołczno. [34](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=338) W 1885 roku wóz pocztowy wyjeżdżał z Człuchowa za piętnaście ósma i za dwadzieścia dziewiąta był tutaj. [36](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=841) W 1896 roku przewodnik dla rowerzystów prowadził tędy trasę z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) do Człuchowa. [43](https://www.digitale-sammlungen.de/de/view/bsb11809197?page=261)
+Od 1881 roku listy do Krępska, Gwieździna i Pawłówka szły przez małe Stołczno. [34](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=338) W 1885 roku wóz pocztowy wyjeżdżał z Człuchowa za piętnaście ósma i za dwadzieścia dziewiąta był tutaj. [36](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=841) W 1896 roku przewodnik dla rowerzystów prowadził tędy trasę z Rzeczenicy do Człuchowa. [43](https://www.digitale-sammlungen.de/de/view/bsb11809197?page=261)
 
 ![Dotąd Człuchów, odtąd Stołczno](assets/poczta1881.webp)
 
@@ -164,7 +164,7 @@ W 1874 roku majątek należał do Furbacha, dawnego nadleśniczego. Od tego ro
 
 ### Seehaferowie
 
-W 1887 roku jedyny nauczyciel, Adam Seehafer, miał pod opieką 57 dzieci. [54](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html) Siedem lat później w progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/) uczył się Karl Seehafer ze Stołczna. [41](https://archive.org/details/kpbc.umk.pl.1767_Programm_des_vollberechtiger_1894_001_242986) To najpewniej ktoś z jego rodziny.
+W 1887 roku jedyny nauczyciel, Adam Seehafer, miał pod opieką 57 dzieci. [54](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html) Siedem lat później w progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/) uczył się Karl Seehafer ze Stołczna. [41](https://archive.org/details/kpbc.umk.pl.1767_Programm_des_vollberechtiger_1894_001_242986) To najpewniej ktoś z jego rodziny. W styczniu 1916 roku nauczyciel Seehafer ze Stołczna dostał odznaczenie, orła Orderu Hohenzollernów. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FDPGYOUJAWFLMYRGZ3PCAGA6FX7MTYNS?issuepage=1) Imienia nie podano. Jeśli to Adam, uczył tu co najmniej 29 lat.
 
 ### Droga z Przechlewa
 
@@ -222,6 +222,12 @@ Po polsku: szkoda od wichury. Friedrichshof przy Stolzenfelde to dzisiejsze Dobo
 
 W 1910 roku w Stołcznie mieszkały 83 kobiety i tylko 59 mężczyzn. Po raz pierwszy w znanych nam spisach katolików było więcej niż ewangelików. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65/mode/1up)
 
+### Koniczyna z własnego pola
+
+Dwór w Stołcznie sprzedawał ziarno na siew. W marcu 1904 roku miał czerwoną i białą koniczynę. Obiecywał, że wykiełkuje 95 ziaren na sto. Cetnar, czyli pięćdziesiąt kilogramów, czerwonej kosztował 53 marki, a białej 65. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJPX647QONYVUFYECNRAKBDFV37VQC3R?issuepage=11) W sierpniu sprzedawał trzy odmiany żyta. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7SDPKPHGNMVYTCG27DEXJXU7QAFGDJN7?issuepage=10) W marcu 1915 roku, w czasie wojny, za cetnar czerwonej koniczyny chciał już 110 marek. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GGHFWYF66T4SPURRNHBSLCWLS5BH3XBF?issuepage=19)
+
+Majątek długo zajmował się nasionami. W lutym 1923 roku Furbach ze Stołczna, w druku „Fuhrbach”, był na urzędowej liście z polami owsa i jęczmienia, z których ziarno nadawało się na siew. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TZ6O4TCQTKDA4N5RZAT7FJ4ZIOACXJFQ?issuepage=6)
+
 ### Żmija w zielonce
 
 Na początku września 1913 roku gazeta opisała wypadek w majątku Stołczno. Szesnastoletni Schulz był synem karbowego, czyli człowieka, który pilnował robotników w majątku. Wieczorem chciał dać koniom jeść. Nabrał na widły świeżo skoszonej zieleniny i zarzucił ją na ramię. W środku leżała żmija. Ugryzła go w ramię, a ono mocno spuchło. Chłopca zabrano do domu. Był ciężko chory, ale lekarz miał nadzieję, że go uratuje. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_207_168453/page/n5) Czy wyzdrowiał, nie wiemy.
@@ -255,6 +261,14 @@ Falk pracował na poczcie w Stołcznie. W 1925 roku był też przewodniczący
 ### Jedna klasa
 
 W 1927 roku jeden nauczyciel uczył 44 dzieci w jednej izbie. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+
+### Majątek dla osadników
+
+W styczniu 1930 roku gazeta z Oldenburga, na drugim końcu Niemiec, wydrukowała list osadnika z tych stron. Pisał, że jeszcze w tym roku w powiecie zostaną podzielone na gospodarstwa cztery majątki: [Sąpolno](https://adamzorib.github.io/sapolno/), [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/), Friedrichshof i czwarty, w druku „Bartenfelde”. To najpewniej [Barkowo](https://adamzorib.github.io/barkowo/). [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SRYPGZ6KYNHEJOC7737N6HBF5A6PV6J5?issuepage=3) Friedrichshof to najpewniej dzisiejsze Dobojewo koło Stołczna. List mówił o planie. Na mapie z 1935 roku na polach stoją już pojedyncze zagrody. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Czy powstały z tego podziału, nie wiemy.
+
+### W pasie granicznym
+
+Od 30 grudnia 1933 roku Stołczno leżało w pasie granicznym, czyli w strefie celnej. Obowiązywały tam osobne przepisy. Do pasa włączono całą wieś, razem z zagrodami na polach, a także [Rzeczenicę](https://adamzorib.github.io/rzeczenica/) i [Gwieździn](https://adamzorib.github.io/gwiezdzin/). Trzy lata wcześniej linia biegła dalej na wschód, przez Zawadę i Szczytno. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1)
 
 ### Robert Schewe
 
@@ -294,7 +308,7 @@ Gazeta napisała, że dwaj bracia Trebnicowie dostali przywilej na 64 włóki w�
 
 ### „Nieuk” i „Nie w sosie”
 
-Na początku XXI wieku uczniowie w Stołcznie wydawali gazetkę „Nieuk”. Kabaret „Nie w sosie” grał „Lektury na wesoło”. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618) W 2001 roku ich szkole groziło zamknięcie, tak jak szkołom w [Barkowie](https://adamzorib.github.io/barkowo/) i Biskupnicy. W lutym 2002 roku dyrektorzy trzech szkół podpisali porozumienie. W Barkowie zostało gimnazjum, w Stołcznie podstawówka z filią w Biskupnicy. Do Stołczna i Biskupnicy chodziło razem 235 uczniów. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
+Na początku XXI wieku uczniowie w Stołcznie wydawali gazetkę „Nieuk”. Kabaret „Nie w sosie” grał „Lektury na wesoło”. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618) W 2001 roku ich szkole groziło zamknięcie, tak jak szkołom w Barkowie i Biskupnicy. W lutym 2002 roku dyrektorzy trzech szkół podpisali porozumienie. W Barkowie zostało gimnazjum, w Stołcznie podstawówka z filią w Biskupnicy. Do Stołczna i Biskupnicy chodziło razem 235 uczniów. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
 
 W 2003 roku rodzice poprosili szkołę o kurs komputerowy. Chcieli „dorównać wiedzą informatyczną swoim pociechom”. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74592)
 
@@ -388,11 +402,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 II 1903** — Wichura przewraca oborę w Dobojewie. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_049_164144/page/n4)
 
+**III 1904** — Dwór sprzedaje nasiona koniczyny. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJPX647QONYVUFYECNRAKBDFV37VQC3R?issuepage=11)
+
 **ok. 1 IX 1913** — Żmija gryzie szesnastoletniego Schulza. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_207_168453/page/n5)
 
 **1914–1919** — Listy strat z wojny. Przy 6 nazwiskach słowo „nie żyje”. [96](https://doi.org/10.5281/zenodo.18330751)
 
+**I 1916** — Order dla nauczyciela Seehafera. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FDPGYOUJAWFLMYRGZ3PCAGA6FX7MTYNS?issuepage=1)
+
 **1927** — Szkoła ma 44 uczniów. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+
+**I 1930** — Gazeta zapowiada podział majątku Friedrichshof. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SRYPGZ6KYNHEJOC7737N6HBF5A6PV6J5?issuepage=3)
+
+**30 XII 1933** — Wieś leży odtąd w pasie granicznym. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5D2DSINHS6BEJIFEEHUUVZGYLO5BV32A?issuepage=2)
 
 **1939** — 351 mieszkańców, najwięcej w spisach. [77](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
@@ -877,6 +899,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 103. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 X 2000, s. 7](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) · PL  
    Relacja z obchodów 650-lecia Stołczna — Tekst rozpoznany maszynowo · XII 2026
+
+104. [Deutsche Tageszeitung (Berlin), 15 III 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJPX647QONYVUFYECNRAKBDFV37VQC3R?issuepage=11) · DE  
+   s. 11: dwór Stołczno sprzedaje nasiona koniczyny. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+105. [Deutsche Tageszeitung (Berlin), 15 VIII 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7SDPKPHGNMVYTCG27DEXJXU7QAFGDJN7?issuepage=10) · DE  
+   s. 10: dwór Stołczno sprzedaje żyto na siew — Tekst rozpoznany maszynowo · XII 2026
+
+106. [Deutsche Tageszeitung (Berlin), 6 III 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GGHFWYF66T4SPURRNHBSLCWLS5BH3XBF?issuepage=19) · DE  
+   s. 19: dwór Stołczno sprzedaje czerwoną koniczynę — Tekst rozpoznany maszynowo · XII 2026
+
+107. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 20 I 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FDPGYOUJAWFLMYRGZ3PCAGA6FX7MTYNS?issuepage=1) · DE  
+   s. 1: order dla nauczyciela Seehafera ze Stołczna — Tekst rozpoznany maszynowo · XII 2026
+
+108. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 24 II 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TZ6O4TCQTKDA4N5RZAT7FJ4ZIOACXJFQ?issuepage=6) · DE  
+   s. 6: urzędowa lista pól, z których wolno sprzedawać ziarno na siew — Tekst rozpoznany maszynowo · XII 2026
+
+109. [Oldenburgische Volkszeitung, 22 I 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SRYPGZ6KYNHEJOC7737N6HBF5A6PV6J5?issuepage=3) · DE  
+   s. 3: list osadnika o podziale czterech majątków — Tekst rozpoznany maszynowo · XII 2026
+
+110. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 22 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) · DE  
+   s. 1: rozporządzenie o pasie granicznym z 25 czerwca. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+111. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 18 XII 1933](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5D2DSINHS6BEJIFEEHUUVZGYLO5BV32A?issuepage=2) · DE  
+   s. 2: nowa linia pasa granicznego. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

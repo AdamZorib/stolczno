@@ -262,7 +262,7 @@ Notatka z toruńskiej gazety, wrzesień 1913 roku. Kreuzotter to żmija, Stolz
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 21 wpisów z miejscem Stolzenfelde w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Stolpenfelde. To 20 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 6 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [96](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: Paul Peters, Karl Kaschub. Z 1916 roku: Willy Falk, Albert Roßbeck. Z 1918 roku: Albert Boese, Hermann Schulz II. [96](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Oto te nazwiska. Na listach z 1914 roku: Paul Peters, Karl Kaschub. Z 1916 roku: Willy Falk, Albert Roßbeck. Z 1918 roku: Albert Boese, Hermann Schulz II. [96](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Eberhard Furbach z 35. pułku artylerii polowej był ranny na liście z lipca 1916 roku. [96](https://doi.org/10.5281/zenodo.18330751) Czy należał do rodziny właścicieli majątku, nie wiemy. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 

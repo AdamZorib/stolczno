@@ -520,7 +520,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1818 | 139 | 29 dymów. [18](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=398) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno.html) |
 | 1847 | 223 | 32 domy. [25](https://www.digitale-sammlungen.de/de/view/bsb11416184?page=126) |
-| przed 1867 | 197 | 17 domów. 171 ewangelików, 26 katolików. Druk z 1868 roku. [31](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) |
+| 1864 | 197 | 17 domów. 171 ewangelików, 26 katolików. Druk z 1868 roku. [31](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) |
 | 1867 | 299 | Cały obszar dworski, razem z majątkiem Friedrichshof. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
 | 1871 | 186 | Samo Stołczno, 16 domów. Z majątkiem Friedrichshof 293 osoby w 23 domach. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
 | 1885 | 152 | 17 domów. 135 ewangelików, 17 katolików. [38](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) |

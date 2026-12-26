@@ -90,7 +90,7 @@ W 1837 roku katolicy ze Stołczna i Jaromierza sami oświadczyli, że chcą n
 
 ### Olszowe bagno
 
-Folwark na południe od wsi nazywał się Ellerbruch, czyli olszowe bagno. 4 września 1841 roku rejencja ogłosiła, że folwark ma nową nazwę: Friedrichshof. [22](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=634) Dziś jest to Dobojewo. [53](https://pl.wikipedia.org/wiki/Dobojewo_(wojew%C3%B3dztwo_pomorskie))
+Folwark na południe od wsi nazywał się Ellerbruch, czyli olszowe bagno. 4 września 1841 roku rejencja ogłosiła, że folwark ma nową nazwę: Friedrichshof. [22](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=634) Dziś jest to Dobojewo. [53](https://pl.wikipedia.org/wiki/Dobojewo_(wojew%C3%B3dztwo_pomorskie)) W urzędowym spisie z 1948 roku nazywało się jeszcze inaczej: Franciszków. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120/page/n16)
 
 ![Nowa nazwa folwarku](assets/ellerbruch1841.webp)
 
@@ -302,7 +302,7 @@ W wiadomości spod Hamburga jest też drugi majątek, [Ulrichsdorf koło Sąpol
 
 ### W pasie granicznym
 
-Od 30 grudnia 1933 roku Stołczno leżało w pasie granicznym, czyli w strefie celnej. Obowiązywały tam osobne przepisy. Do pasa włączono całą wieś, razem z zagrodami na polach, a także [Rzeczenicę](https://adamzorib.github.io/rzeczenica/) i [Gwieździn](https://adamzorib.github.io/gwiezdzin/). Trzy lata wcześniej linia biegła dalej na wschód, przez Zawadę i Szczytno. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1)
+Od 30 grudnia 1933 roku Stołczno leżało w pasie granicznym, czyli w strefie celnej. Obowiązywały tam osobne przepisy. Do pasa włączono całą wieś, razem z zagrodami na polach, a także [Rzeczenicę](https://adamzorib.github.io/rzeczenica/) i [Gwieździn](https://adamzorib.github.io/gwiezdzin/). [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5D2DSINHS6BEJIFEEHUUVZGYLO5BV32A?issuepage=2) Trzy lata wcześniej linia biegła dalej na wschód, przez Zawadę i Szczytno. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1)
 
 ### Wspólna gorzelnia
 
@@ -1037,6 +1037,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 127. [Deutsche Tageszeitung, 7 IX 1894](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FMWKCC6A2EDSDRSW4LYSL57Z7HYHIRT3?issuepage=4) · DE  
    S. 4: ogłoszenie von Hertzberga: ostatnia działka w Clausfelde. — Odczyt ze skanu · XII 2026
+
+128. [Szczeciński Dziennik Wojewódzki, nr 13 z 5 VIII 1948, poz. 103](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120/page/n16) · PL  
+   S. 181: gromada Stołczno w gminie Gwieździn, Friedrichshof pod nazwą Franciszków. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

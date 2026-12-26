@@ -286,7 +286,7 @@ W 1927 roku jeden nauczyciel uczył 44 dzieci w jednej izbie. [49](https://ar
 
 ### Majątek dla osadników
 
-W styczniu 1930 roku gazeta z Oldenburga, na drugim końcu Niemiec, wydrukowała list osadnika z tych stron. Pisał, że jeszcze w tym roku w powiecie zostaną podzielone na gospodarstwa cztery majątki: [Sąpolno](https://adamzorib.github.io/sapolno/), [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/), Friedrichshof i czwarty, w druku „Bartenfelde”. To najpewniej [Barkowo](https://adamzorib.github.io/barkowo/). [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SRYPGZ6KYNHEJOC7737N6HBF5A6PV6J5?issuepage=3) Friedrichshof to najpewniej dzisiejsze Dobojewo koło Stołczna. List mówił o planie. Na mapie z 1935 roku na polach stoją już pojedyncze zagrody. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Czy powstały z tego podziału, nie wiemy.
+W styczniu 1930 roku gazeta z Oldenburga, na drugim końcu Niemiec, wydrukowała list osadnika z tych stron. Pisał, że jeszcze w tym roku w powiecie zostaną podzielone na gospodarstwa cztery majątki: Sąpolno, [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/), Friedrichshof i czwarty, w druku „Bartenfelde”. To najpewniej [Barkowo](https://adamzorib.github.io/barkowo/). [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SRYPGZ6KYNHEJOC7737N6HBF5A6PV6J5?issuepage=3) Friedrichshof to najpewniej dzisiejsze Dobojewo koło Stołczna. List mówił o planie. Na mapie z 1935 roku na polach stoją już pojedyncze zagrody. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Czy powstały z tego podziału, nie wiemy.
 
 ### Majątek za pół darmo
 
@@ -297,6 +297,8 @@ W maju 1931 roku gazeta spod Hamburga napisała o licytacji majątku Stołczn
 Cała wiadomość o licytacji Stołczna i drugiego majątku, Ulrichsdorf, gazeta spod Hamburga z 21 maja 1931 roku. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RYGMRFHKOVXS23STMNIFL2IUCHVTKBLA?issuepage=7)
 
 Majątek stracili Furbachowie, w druku „Fuhrbach”. Według gazety mieli go prawie sto lat. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RYGMRFHKOVXS23STMNIFL2IUCHVTKBLA?issuepage=7) To za dużo. W 1843 roku właścicielem był Remmert. [24](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=96) Furbacha znamy tu dopiero z 1874 roku. [32](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403)
+
+W wiadomości spod Hamburga jest też drugi majątek, [Ulrichsdorf koło Sąpolna](https://adamzorib.github.io/sapolno/#ulrichsdorf1928). Miał ponad 1000 mórg i poszedł za 22 000 marek. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RYGMRFHKOVXS23STMNIFL2IUCHVTKBLA?issuepage=7)
 
 ### W pasie granicznym
 

@@ -204,11 +204,19 @@ W 1903 roku we dworze były 52 konie, 198 sztuk bydła, 886 owiec i 210 świ�
 
 W nocy na 23 lutego 1903 roku wichura przewróciła całą oborę we Friedrichshofie, dzisiejszym Dobojewie. Dwie sztuki bydła zginęły od razu. Pięć było tak rannych, że nie dawano im szans. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_049_164144/page/n4)
 
+![„Sturmschaden”](assets/u_burza1903.webp)
+
+Po polsku: szkoda od wichury. Friedrichshof przy Stolzenfelde to dzisiejsze Dobojewo. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_049_164144/page/n4)
+
 W 1910 roku w Stołcznie mieszkały 83 kobiety i tylko 59 mężczyzn. Po raz pierwszy w znanych nam spisach katolików było więcej niż ewangelików. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65/mode/1up)
 
 ### Żmija w zielonce
 
 Na początku września 1913 roku gazeta opisała wypadek w majątku Stołczno. Szesnastoletni Schulz był synem karbowego, czyli człowieka, który pilnował robotników w majątku. Wieczorem chciał dać koniom jeść. Nabrał na widły świeżo skoszonej zieleniny i zarzucił ją na ramię. W środku leżała żmija. Ugryzła go w ramię, a ono mocno spuchło. Chłopca zabrano do domu. Był ciężko chory, ale lekarz miał nadzieję, że go uratuje. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_207_168453/page/n5) Czy wyzdrowiał, nie wiemy.
+
+![„Von einer Kreuzotter gebissen”](assets/u_zmija1913.webp)
+
+Notatka z toruńskiej gazety, wrzesień 1913 roku. Kreuzotter to żmija, Stolzenfelde to Stołczno. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_207_168453/page/n5)
 
 ## 1918–1945 · Kilkanaście nowych gospodarstw
 

@@ -320,7 +320,7 @@ Kiedy ruszyło radzieckie uderzenie, w Stołcznie stał sztab niemieckiej 32. D
 
 ### Trzydzieści sześć rodzin
 
-We wrześniu 1947 roku mieszkało tu 36 rodzin, w tym jedna ukraińska. [57](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Od 1954 do 1961 roku Stołczno było siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada), do której należały Krępsk i Pawłówko. [58](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) [60](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) W pierwszej radzie zasiadło dziesięć osób, wśród nich jedna kobieta, Michalina Opara. [59](https://polona.pl/preview/1363b9ec-9153-4de0-8f89-fa3520c33772)
+We wrześniu 1947 roku mieszkało tu 36 rodzin, w tym jedna ukraińska. [57](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Pod koniec tego lata szli przez Stołczno harcerze z Rzeczenicy. Wędrowali dwa tygodnie i mieli jeden duży garnek na wszystkich. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) Wcześniej pod Nieżywięciem [obrzucono ich kamieniami](https://adamzorib.github.io/niezywiec/#harcerze). Od 1954 do 1961 roku Stołczno było siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada), do której należały Krępsk i Pawłówko. [58](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) [60](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) W pierwszej radzie zasiadło dziesięć osób, wśród nich jedna kobieta, Michalina Opara. [59](https://polona.pl/preview/1363b9ec-9153-4de0-8f89-fa3520c33772)
 
 ### Krowa pozuje
 
@@ -483,6 +483,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1945** — Ostatnia wiadomość o Robercie Schewe. [52](https://archive.org/details/vc-vermiss)
 
 **24 II 1945** — We wsi stoi sztab niemieckiej dywizji. [51](https://archive.org/details/33rd-waffen-grenadier-division)
+
+**lato 1947** — Przez wieś idą harcerze z Rzeczenicy. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
 
 **14 IX 1947** — 36 rodzin. [57](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -1040,6 +1042,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 128. [Szczeciński Dziennik Wojewódzki, nr 13 z 5 VIII 1948, poz. 103](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120/page/n16) · PL  
    S. 181: gromada Stołczno w gminie Gwieździn, Friedrichshof pod nazwą Franciszków. — Odczyt ze skanu · XII 2026
+
+129. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 25 X 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) · PL  
+   S. 10 dodatku: „Harcerskie początki z kamieniem w tle”, wspomnienie nauczyciela z Rzeczenicy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

@@ -266,9 +266,23 @@ W 1927 roku jeden nauczyciel uczył 44 dzieci w jednej izbie. [49](https://ar
 
 W styczniu 1930 roku gazeta z Oldenburga, na drugim końcu Niemiec, wydrukowała list osadnika z tych stron. Pisał, że jeszcze w tym roku w powiecie zostaną podzielone na gospodarstwa cztery majątki: [Sąpolno](https://adamzorib.github.io/sapolno/), [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/), Friedrichshof i czwarty, w druku „Bartenfelde”. To najpewniej [Barkowo](https://adamzorib.github.io/barkowo/). [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SRYPGZ6KYNHEJOC7737N6HBF5A6PV6J5?issuepage=3) Friedrichshof to najpewniej dzisiejsze Dobojewo koło Stołczna. List mówił o planie. Na mapie z 1935 roku na polach stoją już pojedyncze zagrody. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Czy powstały z tego podziału, nie wiemy.
 
+### Majątek za pół darmo
+
+W maju 1931 roku gazeta spod Hamburga napisała o licytacji majątku Stołczno. Miał około 4000 mórg, czyli mniej więcej 1000 hektarów. Sprzedano go w Człuchowie ze zwierzętami, maszynami i całym wyposażeniem. Za 150 tysięcy marek kupił go bank z Piły, Ritterschaftsbank. Gazeta uznała, że to o wiele za tanio. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RYGMRFHKOVXS23STMNIFL2IUCHVTKBLA?issuepage=7) Druga gazeta dodała, że licytacja była przymusowa. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QNIM4VT3T6IYNFFJXYZ7XMSRJU4ZM4JW?issuepage=2) Dnia nie podała żadna.
+
+![Majątki za bezcen](assets/u_licytacja1931.webp)
+
+Cała wiadomość o licytacji Stołczna i drugiego majątku, Ulrichsdorf, gazeta spod Hamburga z 21 maja 1931 roku. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RYGMRFHKOVXS23STMNIFL2IUCHVTKBLA?issuepage=7)
+
+Majątek stracili Furbachowie, w druku „Fuhrbach”. Według gazety mieli go prawie sto lat. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RYGMRFHKOVXS23STMNIFL2IUCHVTKBLA?issuepage=7) To za dużo. W 1843 roku właścicielem był Remmert. [24](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=96) Furbacha znamy tu dopiero z 1874 roku. [32](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403)
+
 ### W pasie granicznym
 
 Od 30 grudnia 1933 roku Stołczno leżało w pasie granicznym, czyli w strefie celnej. Obowiązywały tam osobne przepisy. Do pasa włączono całą wieś, razem z zagrodami na polach, a także [Rzeczenicę](https://adamzorib.github.io/rzeczenica/) i [Gwieździn](https://adamzorib.github.io/gwiezdzin/). Trzy lata wcześniej linia biegła dalej na wschód, przez Zawadę i Szczytno. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1)
+
+### Wspólna gorzelnia
+
+W 1903 roku gorzelnia we dworze już działała. [46](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) W sierpniu 1936 roku założono w Stołcznie spółdzielnię, która miała prowadzić gorzelnię. Jej członkowie mieli przerabiać swoje ziemniaki i zboże na spirytus, na wspólny rachunek. Sąd wpisał ją do rejestru 17 września. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J7DME4XMBM2ZFJDCVB7LHGMTUKXITBKP?issuepage=13) Kto do niej należał, nie wiemy.
 
 ### Robert Schewe
 
@@ -426,7 +440,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **I 1930** — Gazeta zapowiada podział majątku Friedrichshof. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SRYPGZ6KYNHEJOC7737N6HBF5A6PV6J5?issuepage=3)
 
+**V 1931** — Gazeta pisze, że majątek kupił na licytacji bank z Piły. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RYGMRFHKOVXS23STMNIFL2IUCHVTKBLA?issuepage=7)
+
 **30 XII 1933** — Wieś leży odtąd w pasie granicznym. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5D2DSINHS6BEJIFEEHUUVZGYLO5BV32A?issuepage=2)
+
+**17 IX 1936** — Sąd wpisuje do rejestru spółdzielczą gorzelnię. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J7DME4XMBM2ZFJDCVB7LHGMTUKXITBKP?issuepage=13)
 
 **1939** — 351 mieszkańców, najwięcej w spisach. [77](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
@@ -957,6 +975,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 117. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 I 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82322) · PL  
    S. 10: szkółka wędkarska przy szkole w Stołcznie. — Tekst rozpoznany maszynowo · XII 2026
+
+118. [Der Grafschafter, 26 V 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QNIM4VT3T6IYNFFJXYZ7XMSRJU4ZM4JW?issuepage=2) · DE  
+   S. 2, wiadomość z Piły z 23 V: przymusowa licytacja majątku „Stolzenfeld bei Schlochau”. — Tekst rozpoznany maszynowo · XII 2026
+
+119. [Billstedter Zeitung, 21 V 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RYGMRFHKOVXS23STMNIFL2IUCHVTKBLA?issuepage=7) · DE  
+   S. 7, „Verschleuderung von Gütern in der Grenzmark”: licytacja majątku Stolzenfelde koło Człuchowa. — Odczyt ze skanu · XII 2026
+
+120. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 29 IX 1936](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J7DME4XMBM2ZFJDCVB7LHGMTUKXITBKP?issuepage=13) · DE  
+   S. 13, rejestr spółdzielni, nr 68, 17 IX: spółdzielcza gorzelnia w Stołcznie, statut z 20 VIII 1936. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

@@ -218,6 +218,14 @@ Na początku września 1913 roku gazeta opisała wypadek w majątku Stołczno.
 
 Notatka z toruńskiej gazety, wrzesień 1913 roku. Kreuzotter to żmija, Stolzenfelde to Stołczno. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_207_168453/page/n5)
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 21 wpisów z miejscem Stolzenfelde w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Stolpenfelde. To 20 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 6 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [96](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Paul Peters, Karl Kaschub. Z 1916 roku: Willy Falk, Albert Roßbeck. Z 1918 roku: Albert Boese, Hermann Schulz II. [96](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+
+Eberhard Furbach z 35. pułku artylerii polowej był ranny na liście z lipca 1916 roku. [96](https://doi.org/10.5281/zenodo.18330751) Czy należał do rodziny właścicieli majątku, nie wiemy. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ## 1918–1945 · Kilkanaście nowych gospodarstw
 
 ### Nowe zagrody
@@ -353,6 +361,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **23 II 1903** — Wichura przewraca oborę w Dobojewie. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_049_164144/page/n4)
 
 **ok. 1 IX 1913** — Żmija gryzie szesnastoletniego Schulza. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_207_168453/page/n5)
+
+**1914–1919** — Listy strat z wojny. Przy 6 nazwiskach słowo „nie żyje”. [96](https://doi.org/10.5281/zenodo.18330751)
 
 **1927** — Szkoła ma 44 uczniów. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
 
@@ -811,6 +821,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 95. [„Die Presse”, Toruń, nr 207, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_207_168453/page/n5) · DE  
    Wiadomość z Człuchowa z 2 września: żmija w zielonce — Odczyt ze skanu · XII 2026
+
+96. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks niemieckich list strat: 21 wpisów z miejscem Stolzenfelde, Kreis Schlochau, 20 różnych nazwisk z imieniem, 6 ze słowem „tot”. Także z przekręconą nazwą, na przykład Stolpenfelde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 

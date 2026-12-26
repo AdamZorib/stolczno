@@ -118,6 +118,10 @@ Ponad dwadzieścia lat później Remmert szukał nauczyciela do wiejskiej szkoł
 
 Jednym z tych dwojga dzieci był pewnie Friedrich Remmert. Zimą 1856 roku uczył się w akademii rolniczej w Prószkowie na Śląsku. [89](https://www.digitale-sammlungen.de/de/view/bsb11012020?page=133) To najpewniej on dzierżawił potem majątek w Stołcznie i zmarł w 1866 roku. Gazeta w Berlinie podała to w jednym wierszu. [90](https://www.digitale-sammlungen.de/de/view/bsb10932790?page=892)
 
+### Cztery osoby
+
+Jesienią 1848 roku w powiecie była cholera. W Stołcznie pojawiła się 20 listopada. Urzędowy wykaz podaje cztery chore osoby. Wszystkie cztery umarły. W samym Człuchowie zachorowało od 12 października 76 ludzi, a zmarło 39. [121](https://archive.org/details/pbc.gda.pl.Nr_049_74996/page/n8) Nazwisk w wykazie nie ma.
+
 ### Kradzież w pociągu
 
 6 sierpnia 1852 roku między Gdańskiem a Bydgoszczą okradziono wysokiego urzędnika, pana von Puttkammera. Zginęły cztery cenne papiery. Pierwszy na liście nazywał się „Stolzenfelde” i był wart 800 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). [27](https://www.digitale-sammlungen.de/de/view/bsb10486464?page=318) Takie papiery wystawiano pod zastaw majątków. Chodziło najpewniej o Stołczno. Dopiero pięć lat później sąd je unieważnił. [28](https://www.digitale-sammlungen.de/de/view/bsb10694689?page=236)
@@ -125,6 +129,10 @@ Jednym z tych dwojga dzieci był pewnie Friedrich Remmert. Zimą 1856 roku ucz
 ### Podoficer Riebeling
 
 3 lipca 1866 roku w bitwie pod Sadową lekko ranny został podoficer Friedrich Riebeling ze Stołczna. [30](https://www.digitale-sammlungen.de/de/view/bsb10000677?page=638) W grudniu 1871 roku w Stołcznie mieszkało 186 osób, a w majątku Friedrichshof 107. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504)
+
+### Pastwisko w lesie
+
+Stołczno i Friedrichshof miały prawo paść bydło w królewskim lesie. W 1867 roku urzędnik z Człuchowa prowadził sprawę, żeby to prawo ograniczyć i spłacić. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11) O tej samej sprawie pisze [kronika Dębnicy](https://adamzorib.github.io/debnica/).
 
 ## 1871–1918 · Kartka do Patagonii
 
@@ -290,7 +298,7 @@ Robert Schewe był robotnikiem rolnym ze Stołczna. Miał 51 lat, kiedy wzięto 
 
 ### 24 lutego 1945
 
-Kiedy ruszyło radzieckie uderzenie, w Stołcznie stał sztab niemieckiej 32. Dywizji Piechoty. [51](https://archive.org/details/33rd-waffen-grenadier-division) Rosjanie ominęli broniący się Człuchów. Od strony [Dębnicy](https://adamzorib.github.io/debnica/) szybko przeszli przez Stołczno w kierunku Rzeczenicy. [88](https://archive.org/details/pommern1945eines0000lind) Co przeżyli wtedy mieszkańcy, nie wiemy. Został po nich między innymi leśny cmentarz. W 1992 roku widać było na nim 23 groby. [55](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz-2.html)
+Kiedy ruszyło radzieckie uderzenie, w Stołcznie stał sztab niemieckiej 32. Dywizji Piechoty. [51](https://archive.org/details/33rd-waffen-grenadier-division) Rosjanie ominęli broniący się Człuchów. Od strony Dębnicy szybko przeszli przez Stołczno w kierunku Rzeczenicy. [88](https://archive.org/details/pommern1945eines0000lind) Co przeżyli wtedy mieszkańcy, nie wiemy. Został po nich między innymi leśny cmentarz. W 1992 roku widać było na nim 23 groby. [55](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz-2.html)
 
 ## Od 1945 · „Trzeba się wziąć samemu do roboty”
 
@@ -402,9 +410,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1843** — Pan Remmert szuka nauczycielki. [24](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=96)
 
+**20 XI 1848** — We wsi zaczyna się cholera. W kilkanaście dni umierają cztery osoby. [121](https://archive.org/details/pbc.gda.pl.Nr_049_74996/page/n8)
+
 **6 VIII 1852** — Kradzież papieru „Stolzenfelde” w pociągu. [27](https://www.digitale-sammlungen.de/de/view/bsb10486464?page=318)
 
 **3 VII 1866** — Friedrich Riebeling ranny pod Sadową. [30](https://www.digitale-sammlungen.de/de/view/bsb10000677?page=638)
+
+**VII 1867** — Trwa sprawa o pastwisko w królewskim lesie. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11)
 
 **1874** — Urząd stanu cywilnego dla Stołczna, Pawłówka i Krępska. [32](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403)
 
@@ -984,6 +996,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 120. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 29 IX 1936](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J7DME4XMBM2ZFJDCVB7LHGMTUKXITBKP?issuepage=13) · DE  
    S. 13, rejestr spółdzielni, nr 68, 17 IX: spółdzielcza gorzelnia w Stołcznie, statut z 20 VIII 1936. — Odczyt ze skanu · XII 2026
+
+121. [Amtsblatt der Regierung zu Marienwerder nr 49, 6 XII 1848, s. 305](https://archive.org/details/pbc.gda.pl.Nr_049_74996/page/n8) · DE  
+   wykaz chorych na cholerę w rejencji, stan z początku grudnia 1848 roku — Odczyt ze skanu · XII 2026
+
+122. [Königlich Preußischer Staats-Anzeiger, 5 VIII 1867](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11) · DE  
+   spis spraw o pastwiska i wspólne grunty, ogłoszenie rejencji z 5 lipca 1867 roku — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

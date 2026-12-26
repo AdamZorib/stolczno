@@ -218,6 +218,8 @@ Po polsku: dziewczyna, najlepiej ze wsi. Ogłoszenie pani Loescher z Friedrichs
 
 Majątki w Stołcznie i w Dobojewie miały też prawo łowić ryby w jeziorach koło Krępska. W grudniu 1900 roku w Gwieździnie odbyło się w tej sprawie zebranie. Stare prawa do łowienia miały zniknąć za pieniądze. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_299_260990/page/n4) Opowiada o tym [kronika Krępska](https://adamzorib.github.io/krepsk/#ryby1900).
 
+Dobojewo sprzedawało też ptaki do hodowli. W listopadzie 1901 roku duża kaczka rasy rouen kosztowała 3 marki, kaczor 5, a brązowy indor 6 marek. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZIXLRFIRRA2YI2AH5KMGZEKUOKAUWNZ3?issuepage=6)
+
 ### Majątek w liczbach
 
 W 1903 roku we dworze były 52 konie, 198 sztuk bydła, 886 owiec i 210 świń. Działały gorzelnia, wiatrak i cegielnia. Jako właściciela podano Eugena Furbacha. [46](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) Dawny nadleśniczy o tym nazwisku nie żył już od 1896 roku. [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.015.16456240/page/n4) To pewnie jego syn albo stary wpis.
@@ -227,6 +229,8 @@ W nocy na 23 lutego 1903 roku wichura przewróciła całą oborę we Friedrich
 ![„Sturmschaden”](assets/u_burza1903.webp)
 
 Po polsku: szkoda od wichury. Friedrichshof przy Stolzenfelde to dzisiejsze Dobojewo. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_049_164144/page/n4)
+
+W sierpniu tego samego roku E. Loescher z Friedrichshofu dał ogłoszenie dla hodowców z terenów, które zalała powódź. Mógł wziąć od 50 do 100 owiec spodziewających się jagniąt i karmić je do 15 maja 1904 roku. W zamian chciał zatrzymać jagnięta. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KBHKGCDCA67S4TJ6XCVUBJJE2HMOIAMP?issuepage=12) Czy ktoś przysłał mu owce, nie wiemy.
 
 W 1910 roku w Stołcznie mieszkały 83 kobiety i tylko 59 mężczyzn. Po raz pierwszy w znanych nam spisach katolików było więcej niż ewangelików. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65/mode/1up)
 
@@ -439,6 +443,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1903** — Spis majątku: 886 owiec i 52 konie. [46](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up)
 
 **23 II 1903** — Wichura przewraca oborę w Dobojewie. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_049_164144/page/n4)
+
+**VIII 1903** — Loescher z Dobojewa przyjmie na zimę owce z terenów powodzi. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KBHKGCDCA67S4TJ6XCVUBJJE2HMOIAMP?issuepage=12)
 
 **III 1904** — Dwór sprzedaje nasiona koniczyny. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJPX647QONYVUFYECNRAKBDFV37VQC3R?issuepage=11)
 
@@ -950,16 +956,16 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 11: dwór Stołczno sprzedaje nasiona koniczyny. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 105. [Deutsche Tageszeitung (Berlin), 15 VIII 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7SDPKPHGNMVYTCG27DEXJXU7QAFGDJN7?issuepage=10) · DE  
-   s. 10: dwór Stołczno sprzedaje żyto na siew — Tekst rozpoznany maszynowo · XII 2026
+   s. 10: dwór Stołczno sprzedaje żyto na siew — Odczyt ze skanu · XII 2026
 
 106. [Deutsche Tageszeitung (Berlin), 6 III 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GGHFWYF66T4SPURRNHBSLCWLS5BH3XBF?issuepage=19) · DE  
-   s. 19: dwór Stołczno sprzedaje czerwoną koniczynę — Tekst rozpoznany maszynowo · XII 2026
+   s. 19: dwór Stołczno sprzedaje czerwoną koniczynę — Odczyt ze skanu · XII 2026
 
 107. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 20 I 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FDPGYOUJAWFLMYRGZ3PCAGA6FX7MTYNS?issuepage=1) · DE  
-   s. 1: order dla nauczyciela Seehafera ze Stołczna — Tekst rozpoznany maszynowo · XII 2026
+   s. 1: order dla nauczyciela Seehafera ze Stołczna — Odczyt ze skanu · XII 2026
 
 108. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 24 II 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TZ6O4TCQTKDA4N5RZAT7FJ4ZIOACXJFQ?issuepage=6) · DE  
-   s. 6: urzędowa lista pól, z których wolno sprzedawać ziarno na siew — Tekst rozpoznany maszynowo · XII 2026
+   s. 6: urzędowa lista pól, z których wolno sprzedawać ziarno na siew — Odczyt ze skanu · XII 2026
 
 109. [Oldenburgische Volkszeitung, 22 I 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SRYPGZ6KYNHEJOC7737N6HBF5A6PV6J5?issuepage=3) · DE  
    s. 3: list osadnika o podziale czterech majątków — Tekst rozpoznany maszynowo · XII 2026
@@ -989,7 +995,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 10: szkółka wędkarska przy szkole w Stołcznie. — Tekst rozpoznany maszynowo · XII 2026
 
 118. [Der Grafschafter, 26 V 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QNIM4VT3T6IYNFFJXYZ7XMSRJU4ZM4JW?issuepage=2) · DE  
-   S. 2, wiadomość z Piły z 23 V: przymusowa licytacja majątku „Stolzenfeld bei Schlochau”. — Tekst rozpoznany maszynowo · XII 2026
+   S. 2, wiadomość z Piły z 23 V: przymusowa licytacja majątku „Stolzenfeld bei Schlochau”. — Odczyt ze skanu · XII 2026
 
 119. [Billstedter Zeitung, 21 V 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RYGMRFHKOVXS23STMNIFL2IUCHVTKBLA?issuepage=7) · DE  
    S. 7, „Verschleuderung von Gütern in der Grenzmark”: licytacja majątku Stolzenfelde koło Człuchowa. — Odczyt ze skanu · XII 2026
@@ -1002,6 +1008,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 122. [Königlich Preußischer Staats-Anzeiger, 5 VIII 1867](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11) · DE  
    spis spraw o pastwiska i wspólne grunty, ogłoszenie rejencji z 5 lipca 1867 roku — Odczyt ze skanu · XII 2026
+
+123. [Deutsche Tageszeitung, 7 XI 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZIXLRFIRRA2YI2AH5KMGZEKUOKAUWNZ3?issuepage=6) · DE  
+   S. 6: ptaki do hodowli z Friedrichshofu. — Odczyt ze skanu · XII 2026
+
+124. [Deutsche Tageszeitung, 20 VIII 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KBHKGCDCA67S4TJ6XCVUBJJE2HMOIAMP?issuepage=12) · DE  
+   S. 12: E. Loescher przyjmie owce z terenów powodzi. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

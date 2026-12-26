@@ -78,7 +78,7 @@ Wieś stoi po obu stronach drogi. Na jej skraju podpisano Brauerey, czyli browar
 
 ### Panowie Krieger
 
-W 1804 roku urodził się tu Gotthilf Leopold Krieger, syn właściciela. Skończył szkołę w Elblągu i prawo. W 1827 roku przejął majątek po ojcu i wkrótce potem zmarł. [16](https://www.digitale-sammlungen.de/de/view/bsb11490856?page=8) W 1823 roku pan Krieger ze Stołczna zamówił drukowaną kronikę Krzyżaków. [17](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) W 1835 roku stany powiatu wybrały na deputowanego pana Kriegera ze Stołczna. [19](https://www.digitale-sammlungen.de/de/view/bsb10014907?page=187) Był to pewnie ktoś inny z rodziny.
+W 1804 roku urodził się tu Gotthilf Leopold Krieger, syn właściciela. Skończył szkołę w Elblągu i prawo. W 1823 roku pan Krieger ze Stołczna, najpewniej ojciec, zamówił drukowaną kronikę Krzyżaków. [17](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) W 1827 roku Gotthilf przejął majątek po ojcu i wkrótce potem zmarł. [16](https://www.digitale-sammlungen.de/de/view/bsb11490856?page=8) W 1835 roku stany powiatu wybrały na deputowanego pana Kriegera ze Stołczna. [19](https://www.digitale-sammlungen.de/de/view/bsb10014907?page=187) Był to pewnie ktoś inny z rodziny.
 
 ### Szkoła i chlew
 
@@ -90,7 +90,7 @@ W 1837 roku katolicy ze Stołczna i Jaromierza sami oświadczyli, że chcą n
 
 ### Olszowe bagno
 
-Folwark na południe od wsi nazywał się Ellerbruch, czyli olszowe bagno. 4 września 1841 roku rejencja ogłosiła, że folwark ma nową nazwę: Friedrichshof. [22](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=634) Dziś jest to Dobojewo. [53](https://pl.wikipedia.org/wiki/Dobojewo_(wojew%C3%B3dztwo_pomorskie)) W urzędowym spisie z 1948 roku nazywało się jeszcze inaczej: Franciszków. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120/page/n16)
+Folwark na południe od wsi nazywał się Ellerbruch, czyli olszowe bagno. 4 września 1841 roku rejencja ogłosiła, że folwark ma nową nazwę: Friedrichshof. [22](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=634) W urzędowym spisie z 1948 roku nazywał się jeszcze inaczej: Franciszków. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120/page/n16) Dziś jest to Dobojewo. [53](https://pl.wikipedia.org/wiki/Dobojewo_(wojew%C3%B3dztwo_pomorskie))
 
 ![Nowa nazwa folwarku](assets/ellerbruch1841.webp)
 
@@ -114,9 +114,7 @@ W lutym 1843 roku właściciel majątku, pan Remmert, szukał nauczycielki do 
 
 Dwa sąsiednie ogłoszenia w dzienniku urzędowym. [24](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=96)
 
-Ponad dwadzieścia lat później Remmert szukał nauczyciela do wiejskiej szkoły. Sam mieszkał już pod Człuchowem. [29](https://www.digitale-sammlungen.de/de/view/bsb10014937?page=228)
-
-Jednym z tych dwojga dzieci był pewnie Friedrich Remmert. Zimą 1856 roku uczył się w akademii rolniczej w Prószkowie na Śląsku. [89](https://www.digitale-sammlungen.de/de/view/bsb11012020?page=133) To najpewniej on dzierżawił potem majątek w Stołcznie i zmarł w 1866 roku. Gazeta w Berlinie podała to w jednym wierszu. [90](https://www.digitale-sammlungen.de/de/view/bsb10932790?page=892)
+Jednym z tych dwojga dzieci był pewnie Friedrich Remmert. Zimą 1856 roku uczył się w akademii rolniczej w Prószkowie na Śląsku. [89](https://www.digitale-sammlungen.de/de/view/bsb11012020?page=133) W 1865 roku właściciel szukał nauczyciela do wiejskiej szkoły. Sam mieszkał już pod Człuchowem. [29](https://www.digitale-sammlungen.de/de/view/bsb10014937?page=228) Majątek dzierżawił wtedy najpewniej Friedrich. Zmarł w 1866 roku. Gazeta w Berlinie podała to w jednym wierszu. [90](https://www.digitale-sammlungen.de/de/view/bsb10932790?page=892)
 
 ### Cztery osoby
 
@@ -128,13 +126,19 @@ Jesienią 1848 roku w powiecie była cholera. W Stołcznie pojawiła się 20 
 
 ### Podoficer Riebeling
 
-3 lipca 1866 roku w bitwie pod Sadową lekko ranny został podoficer Friedrich Riebeling ze Stołczna. [30](https://www.digitale-sammlungen.de/de/view/bsb10000677?page=638) W grudniu 1871 roku w Stołcznie mieszkało 186 osób, a w majątku Friedrichshof 107. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504)
+3 lipca 1866 roku w bitwie pod Sadową lekko ranny został podoficer Friedrich Riebeling ze Stołczna. [30](https://www.digitale-sammlungen.de/de/view/bsb10000677?page=638)
 
 ### Pastwisko w lesie
 
 Stołczno i Friedrichshof miały prawo paść bydło w królewskim lesie. W 1867 roku urzędnik z Człuchowa prowadził sprawę, żeby to prawo ograniczyć i spłacić. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11) O tej samej sprawie pisze [kronika Dębnicy](https://adamzorib.github.io/debnica/).
 
 ## 1871–1918 · Kartka do Patagonii
+
+### Pan Furbach i dzwony bez kościoła
+
+W 1874 roku majątek należał do Furbacha, dawnego nadleśniczego. Od tego roku prowadził on też urząd stanu cywilnego dla Stołczna, Pawłówka i Krępska. [32](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) W 1892 roku dwór miał cegielnię, wiatrak i mleczarnię. [39](https://www.digitale-sammlungen.de/de/view/bsb11523042?page=55)
+
+Starego kościoła już nie było. Rozebrano go w XIX wieku i zostały po nim dwa dzwony. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n274/mode/1up) Oba oddano w czasie pierwszej wojny światowej. Jeden był z 1609 roku. Trzeci dzwon, odlany w Gdańsku w 1892 roku, wisiał w osobnej dzwonnicy jeszcze w czasie drugiej wojny. [54](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html)
 
 ### Nowa poczta
 
@@ -165,10 +169,6 @@ Dwa ogłoszenia poczty z jednego numeru dziennika urzędowego. [35](https://www
 ![Pięć minut gradu](assets/grad1885.webp)
 
 Wiadomość w gazecie z Torunia. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_134_137905/page/n1/mode/1up)
-
-### Pan Furbach
-
-W 1874 roku majątek należał do Furbacha, dawnego nadleśniczego. Od tego roku prowadził on też urząd stanu cywilnego dla Stołczna, Pawłówka i Krępska. [32](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) W 1892 roku dwór miał cegielnię, wiatrak i mleczarnię. [39](https://www.digitale-sammlungen.de/de/view/bsb11523042?page=55) Kościoła już nie było. Rozebrano go w XIX wieku i zostały po nim dwa dzwony. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n274/mode/1up) Oba oddano w czasie pierwszej wojny światowej. Jeden był z 1609 roku. Trzeci dzwon, odlany w Gdańsku w 1892 roku, wisiał w osobnej dzwonnicy jeszcze w czasie drugiej wojny. [54](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html)
 
 ### Seehaferowie
 
@@ -206,8 +206,6 @@ Ogłoszenie o sprzedaży drzew z granicy Stołczna i Pawłówka. [84](https:/
 
 11 listopada 1897 roku po południu młócono maszyną parową. Obok stała wielka stodoła pełna snopów żyta. Spaliła się. Pożar zaczął się pewnie od iskry z maszyny. Młocarnia spłonęła razem ze stodołą. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_268_264809/page/n1)
 
-W styczniu 1900 roku Furbach urządził polowanie. Dziesięciu myśliwych zabiło 43 zające i trzy kozły. Najwięcej, trzynaście zajęcy, ustrzelił pan Busch z majątku Zawadda. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_023_260122) W kwietniu tego samego roku majątek Stołczno ogłosił w gazecie, że ma na sprzedaż trzydzieści kilka metrów sześciennych brzozy. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_089_260188/page/n5)
-
 ### Głosować u sąsiada
 
 27 października 1898 roku były prawybory do pruskiego sejmu. Mieszkańcy wybierali elektorów, a ci tydzień później posłów. Krępsk miał 713 mieszkańców, Stołczno 174. Mimo to mieszkańcy Krępska musieli iść głosować do Stołczna. Wyborcy katolickiej partii Centrum napisali do Berlina, że to celowe utrudnienie. Kandydował sam [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat). [45](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
@@ -216,9 +214,9 @@ W styczniu 1900 roku Furbach urządził polowanie. Dziesięciu myśliwych zabi
 
 Fragment protestu w druku pruskiego sejmu. [45](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
 
-### Nauka wykwintnej kuchni
+### Loescherowie z Dobojewa
 
-Pod koniec XIX wieku Dobojewo nazywało się Friedrichshof i było osobnym majątkiem. W 1903 roku jako właściciela podano Ernsta Loeschera. [46](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) W lipcu 1898 roku gazeta opisała [zebranie rolników z powiatu](https://adamzorib.github.io/mosiny/#ogiery1898). Wybrano na nim trzy osoby, a wśród nich pana Loeschera z Friedrichshofu. Miały wyszukać w stadninie w Kwidzynie ogiery najlepsze dla okolicy. Te ogiery miały stać w czterech miejscach powiatu, żeby gospodarze mogli tam przyprowadzać klacze. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_173_259231/page/n4) Imienia Loeschera gazeta nie podała.
+Dobojewo nazywało się wtedy Friedrichshof i było osobnym majątkiem. W 1903 roku jako właściciela podano Ernsta Loeschera. [46](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) W lipcu 1898 roku gazeta opisała [zebranie rolników z powiatu](https://adamzorib.github.io/mosiny/#ogiery1898). Wybrano na nim trzy osoby, a wśród nich pana Loeschera z Friedrichshofu. Miały wyszukać w stadninie w Kwidzynie ogiery najlepsze dla okolicy. Te ogiery miały stać w czterech miejscach powiatu, żeby gospodarze mogli tam przyprowadzać klacze. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_173_259231/page/n4) Imienia Loeschera gazeta nie podała.
 
 W październiku 1899 roku ogłoszenie dała pani Loescher, żona właściciela majątku. Szukała uczciwej i pracowitej dziewczyny, najlepiej ze wsi. Dziewczyna miała się u niej uczyć gospodarstwa i wykwintnej kuchni. Nauka miała być bezpłatna. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_237_259481/page/n11) Podobne ogłoszenie ukazało się już latem 1898 roku. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_173_259231/page/n10) Czy ktoś się zgłosił, nie wiemy.
 
@@ -230,10 +228,6 @@ Majątki w Stołcznie i w Dobojewie miały też prawo łowić ryby w jeziora
 
 Dobojewo sprzedawało też ptaki do hodowli. W listopadzie 1901 roku duża kaczka rasy rouen kosztowała 3 marki, kaczor 5, a brązowy indor 6 marek. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZIXLRFIRRA2YI2AH5KMGZEKUOKAUWNZ3?issuepage=6)
 
-### Majątek w liczbach
-
-W 1903 roku we dworze były 52 konie, 198 sztuk bydła, 886 owiec i 210 świń. Działały gorzelnia, wiatrak i cegielnia. Jako właściciela podano Eugena Furbacha. [46](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) Dawny nadleśniczy o tym nazwisku nie żył już od 1896 roku. [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.015.16456240/page/n4) To pewnie jego syn albo stary wpis.
-
 W nocy na 23 lutego 1903 roku wichura przewróciła całą oborę we Friedrichshofie, dzisiejszym Dobojewie. Dwie sztuki bydła zginęły od razu. Pięć było tak rannych, że nie dawano im szans. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_049_164144/page/n4)
 
 ![„Sturmschaden”](assets/u_burza1903.webp)
@@ -242,13 +236,21 @@ Po polsku: szkoda od wichury. Friedrichshof przy Stolzenfelde to dzisiejsze Dobo
 
 W sierpniu tego samego roku E. Loescher z Friedrichshofu dał ogłoszenie dla hodowców z terenów, które zalała powódź. Mógł wziąć od 50 do 100 owiec spodziewających się jagniąt i karmić je do 15 maja 1904 roku. W zamian chciał zatrzymać jagnięta. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KBHKGCDCA67S4TJ6XCVUBJJE2HMOIAMP?issuepage=12) Czy ktoś przysłał mu owce, nie wiemy.
 
+### Polowanie i brzoza
+
+W styczniu 1900 roku Furbach urządził polowanie. Dziesięciu myśliwych zabiło 43 zające i trzy kozły. Najwięcej, trzynaście zajęcy, ustrzelił pan Busch z majątku Zawadda. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_023_260122) W kwietniu tego samego roku majątek Stołczno ogłosił w gazecie, że ma na sprzedaż trzydzieści kilka metrów sześciennych brzozy. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_089_260188/page/n5)
+
+### Majątek w liczbach
+
+W 1903 roku we dworze były 52 konie, 198 sztuk bydła, 886 owiec i 210 świń. Działały gorzelnia, wiatrak i cegielnia. Jako właściciela podano Eugena Furbacha. [46](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) Dawny nadleśniczy o tym nazwisku nie żył już od 1896 roku. [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.015.16456240/page/n4) To pewnie jego syn albo stary wpis.
+
 W 1910 roku w Stołcznie mieszkały 83 kobiety i tylko 59 mężczyzn. Po raz pierwszy w znanych nam spisach katolików było więcej niż ewangelików. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65/mode/1up)
 
 ### Koniczyna z własnego pola
 
 Dwór w Stołcznie sprzedawał ziarno na siew. W marcu 1904 roku miał czerwoną i białą koniczynę. Obiecywał, że wykiełkuje 95 ziaren na sto. Cetnar, czyli pięćdziesiąt kilogramów, czerwonej kosztował 53 marki, a białej 65. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJPX647QONYVUFYECNRAKBDFV37VQC3R?issuepage=11) W sierpniu sprzedawał trzy odmiany żyta. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7SDPKPHGNMVYTCG27DEXJXU7QAFGDJN7?issuepage=10) W marcu 1915 roku, w czasie wojny, za cetnar czerwonej koniczyny chciał już 110 marek. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GGHFWYF66T4SPURRNHBSLCWLS5BH3XBF?issuepage=19)
 
-Majątek długo zajmował się nasionami. W lutym 1923 roku Furbach ze Stołczna, w druku „Fuhrbach”, był na urzędowej liście z polami owsa i jęczmienia, z których ziarno nadawało się na siew. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TZ6O4TCQTKDA4N5RZAT7FJ4ZIOACXJFQ?issuepage=6)
+W lutym 1923 roku Furbach ze Stołczna, w druku „Fuhrbach”, był na urzędowej liście z polami owsa i jęczmienia, z których ziarno nadawało się na siew. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TZ6O4TCQTKDA4N5RZAT7FJ4ZIOACXJFQ?issuepage=6)
 
 ### Żmija w zielonce
 
@@ -268,14 +270,6 @@ Eberhard Furbach z 35. pułku artylerii polowej był ranny na liście z lipca 
 
 ## 1918–1945 · Kilkanaście nowych gospodarstw
 
-### Nowe zagrody
-
-W 1910 roku w Stołcznie mieszkały 142 osoby, a w sąsiednim Dobojewie 101, razem 243. [91](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65) W 1925 roku liczono je już wspólnie i wyszło 315 osób. [92](http://gemeinde.stolzenfelde.kreis-schlochau.de/) W 1939 roku było ich 351, najwięcej w znanych nam spisach. [77](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Na mapie z 1935 roku na polach daleko od dworu stoją pojedyncze zagrody. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Majątek podzielono wtedy na działki i powstało kilkanaście gospodarstw. [3](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-stolczno.html)
-
-![Zagrody „zu Stolzenfelde”](assets/mapa1935.webp)
-
-Skrótem Gut oznaczono dwór. Nowe zagrody stoją w lewym górnym rogu i przy prawym brzegu. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
-
 ### Pszczelarz z poczty
 
 Falk pracował na poczcie w Stołcznie. W 1925 roku był też przewodniczącym koła pszczelarzy z [Krępska](https://adamzorib.github.io/krepsk/). [87](https://archive.org/details/mab-15/page/n72)
@@ -286,7 +280,7 @@ W 1927 roku jeden nauczyciel uczył 44 dzieci w jednej izbie. [49](https://ar
 
 ### Majątek dla osadników
 
-W styczniu 1930 roku gazeta z Oldenburga, na drugim końcu Niemiec, wydrukowała list osadnika z tych stron. Pisał, że jeszcze w tym roku w powiecie zostaną podzielone na gospodarstwa cztery majątki: Sąpolno, [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/), Friedrichshof i czwarty, w druku „Bartenfelde”. To najpewniej [Barkowo](https://adamzorib.github.io/barkowo/). [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SRYPGZ6KYNHEJOC7737N6HBF5A6PV6J5?issuepage=3) Friedrichshof to najpewniej dzisiejsze Dobojewo koło Stołczna. List mówił o planie. Na mapie z 1935 roku na polach stoją już pojedyncze zagrody. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Czy powstały z tego podziału, nie wiemy.
+W styczniu 1930 roku gazeta z Oldenburga, na drugim końcu Niemiec, wydrukowała list osadnika z tych stron. Pisał, że jeszcze w tym roku w powiecie zostaną podzielone na gospodarstwa cztery majątki: Sąpolno, [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/), Friedrichshof i czwarty, w druku „Bartenfelde”. To najpewniej [Barkowo](https://adamzorib.github.io/barkowo/). [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SRYPGZ6KYNHEJOC7737N6HBF5A6PV6J5?issuepage=3) Friedrichshof to najpewniej dzisiejsze Dobojewo koło Stołczna. List mówił o planie. Czy z tego podziału powstały zagrody, które widać na mapie z 1935 roku, nie wiemy. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
 ### Majątek za pół darmo
 
@@ -299,6 +293,14 @@ Cała wiadomość o licytacji Stołczna i drugiego majątku, Ulrichsdorf, gaze
 Majątek stracili Furbachowie, w druku „Fuhrbach”. Według gazety mieli go prawie sto lat. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RYGMRFHKOVXS23STMNIFL2IUCHVTKBLA?issuepage=7) To za dużo. W 1843 roku właścicielem był Remmert. [24](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=96) Furbacha znamy tu dopiero z 1874 roku. [32](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403)
 
 W wiadomości spod Hamburga jest też drugi majątek, [Ulrichsdorf koło Sąpolna](https://adamzorib.github.io/sapolno/#ulrichsdorf1928). Miał ponad 1000 mórg i poszedł za 22 000 marek. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RYGMRFHKOVXS23STMNIFL2IUCHVTKBLA?issuepage=7)
+
+### Nowe zagrody
+
+W 1910 roku w Stołcznie mieszkały 142 osoby, a w sąsiednim Dobojewie 101, razem 243. [91](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n65) W 1925 roku liczono je już wspólnie i wyszło 315 osób. [92](http://gemeinde.stolzenfelde.kreis-schlochau.de/) W 1939 roku było ich 351, najwięcej w znanych nam spisach. [77](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Na mapie z 1935 roku na polach daleko od dworu stoją pojedyncze zagrody. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Między wojnami majątek podzielono na działki i powstało kilkanaście gospodarstw. [3](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-stolczno.html)
+
+![Zagrody „zu Stolzenfelde”](assets/mapa1935.webp)
+
+Skrótem Gut oznaczono dwór. Nowe zagrody stoją w lewym górnym rogu i przy prawym brzegu. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
 ### W pasie granicznym
 
@@ -320,13 +322,17 @@ Kiedy ruszyło radzieckie uderzenie, w Stołcznie stał sztab niemieckiej 32. D
 
 ### Trzydzieści sześć rodzin
 
-We wrześniu 1947 roku mieszkało tu 36 rodzin, w tym jedna ukraińska. [57](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Pod koniec tego lata szli przez Stołczno harcerze z Rzeczenicy. Wędrowali dwa tygodnie i mieli jeden duży garnek na wszystkich. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) Wcześniej pod Nieżywięciem [obrzucono ich kamieniami](https://adamzorib.github.io/niezywiec/#harcerze). Od 1954 do 1961 roku Stołczno było siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada), do której należały Krępsk i Pawłówko. [58](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) [60](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) W pierwszej radzie zasiadło dziesięć osób, wśród nich jedna kobieta, Michalina Opara. [59](https://polona.pl/preview/1363b9ec-9153-4de0-8f89-fa3520c33772)
+We wrześniu 1947 roku mieszkało tu 36 rodzin, w tym jedna ukraińska. [57](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Pod koniec tego lata szli przez Stołczno harcerze z Rzeczenicy. Wędrowali dwa tygodnie i mieli jeden duży garnek na wszystkich. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) Wcześniej pod Nieżywięciem [obrzucono ich kamieniami](https://adamzorib.github.io/niezywiec/#harcerze).
+
+Od 1954 do 1961 roku Stołczno było siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada), do której należały Krępsk i Pawłówko. [58](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) [60](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) W pierwszej radzie zasiadło dziesięć osób, wśród nich jedna kobieta, Michalina Opara. [59](https://polona.pl/preview/1363b9ec-9153-4de0-8f89-fa3520c33772)
 
 ### Krowa pozuje
 
-W maju 1969 roku piąta klasa miała lekcję rysunku na dworze. Fotograf z gazety zrobił im zdjęcie. „Wdzięcznym z pewnością obiektem jest pasąca się krowa”, napisano pod spodem. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69863) W październiku 1973 roku mieszkańców badała tu ekipa lekarzy, jedna z pięciu. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72823)
+W maju 1969 roku piąta klasa miała lekcję rysunku na dworze. Fotograf z gazety zrobił im zdjęcie. „Wdzięcznym z pewnością obiektem jest pasąca się krowa”, napisano pod spodem. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69863)
 
-### Kto pierwszy, ten gorszy
+W październiku 1973 roku mieszkańców wsi badała ekipa lekarzy. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72823)
+
+### Spór o cenę ziemniaków
 
 W styczniu 1989 roku rolnicy ze Stołczna, Krępska i [Kołdowa](https://adamzorib.github.io/koldowo/) spierali się z [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) [Wyczechy](https://adamzorib.github.io/wyczechy/). Gorzelnia w Biskupnicy podała cenę ziemniaków dopiero w dniu, w którym zaczęła je skupować. Po kilku dniach cenę zmieniła. Kto przywiózł ziemniaki później, dostawał więcej. Kto się pospieszył, stracił nawet ponad 300 tysięcy złotych. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898) Trzy lata wcześniej brakowało nawozów. W marcu 1986 roku magazyny „świeciły pustkami”, a przed każdą dostawą ustawiała się kolejka. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3598)
 
@@ -350,19 +356,23 @@ Od września 2000 roku do szkoły w Stołcznie dojeżdżali też czwartoklasi�
 
 Wiosną 2001 roku dorośli aktorzy amatorzy z Człuchowa zagrali wesołą sztukę o Szewczyku Dratewce, Babie Jadze i smoku. Napisał ją dyrektor szkoły w Stołcznie. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67581) W maju gazeta podała, że piątoklasiści ze Stołczna zajęli pierwsze miejsce w człuchowskim konkursie wiedzy o mitologii. Podzielili się nim ze szkołą z [Rychnów](https://adamzorib.github.io/rychnowy/). [115](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67592)
 
+### Wnyki
+
+Wiosną 2001 roku ponad trzydziestu gimnazjalistów przez dwa dni chodziło po lesie z myśliwymi. Szukali wnyków, czyli pętli z drutu, w które łapią się zwierzęta. Znaleźli je. Znaleźli też martwe zwierzęta. Widzieli i żywe: sarny i dzika. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67580)
+
+### Dzwonnica u sąsiadów
+
+W lipcu 2001 roku w Krępsku poświęcono dzwon. Ufundowały go dwie niemieckie rodziny, które mieszkały tam przed wojną. Dzwonnicę postawili razem ludzie z Krępska, Stołczna i Dobojewa. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
+
 ### „Nieuk” i „Nie w sosie”
 
 Na początku XXI wieku uczniowie w Stołcznie wydawali gazetkę „Nieuk”. Kabaret „Nie w sosie” grał „Lektury na wesoło”. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618) W 2001 roku ich szkole groziło zamknięcie, tak jak szkołom w Barkowie i Biskupnicy. W lutym 2002 roku dyrektorzy trzech szkół podpisali porozumienie. W Barkowie zostało gimnazjum, w Stołcznie podstawówka z filią w Biskupnicy. Do Stołczna i Biskupnicy chodziło razem 235 uczniów. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
 
 W 2003 roku rodzice poprosili szkołę o kurs komputerowy. Chcieli „dorównać wiedzą informatyczną swoim pociechom”. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74592)
 
-### Dzwonnica u sąsiadów
+### Referendum
 
-W lipcu 2001 roku w Krępsku poświęcono dzwon. Ufundowały go dwie niemieckie rodziny, które mieszkały tam przed wojną. Dzwonnicę postawili razem ludzie z Krępska, Stołczna i Dobojewa. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
-
-### Wnyki
-
-Wiosną 2001 roku ponad trzydziestu gimnazjalistów przez dwa dni chodziło po lesie z myśliwymi. Szukali wnyków, czyli pętli z drutu, w które łapią się zwierzęta. Znaleźli je. Znaleźli też martwe zwierzęta. Widzieli i żywe: sarny i dzika. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67580)
+W czerwcu 2003 roku Polacy decydowali, czy wejść do Unii Europejskiej. W Stołcznie głosowało 38,7 procent uprawnionych, najmniej w całej gminie. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74560)
 
 ### Konkurs z Małyszem
 
@@ -374,13 +384,9 @@ Dworski park to dwa hektary starych drzew. Długo nikt o niego nie dbał. Zaró
 
 Już we wrześniu 2008 roku na nowej scenie w parku odprawiono mszę i zaczęły się dożynki całej gminy. Sołtysi stanęli do konkursu „Co sołtys ma pod spodniami”. Dochód z loterii poszedł na leczenie chorego dziecka. O dziewiątej wieczorem na stawie rozbłysła niespodzianka przygotowana przez sołtysa. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576) Gospodynie z gminy postawiły na stole gołąbki, klopsy, zapiekanki, pierogi i nadziewanego kurczaka. We wszystkim była kasza. Wójt żartował, że gdyby tak gotowano kaszę w wojsku, „to wszyscy by tam szli na ochotnika”. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576)
 
-Latem 2009 roku, po dwóch latach pracy, były tam alejki, ławki i staw pełen ryb. Rosną tu stare dęby i rzadkie czerwone buki. „Trzeba się wziąć samemu do roboty”, tłumaczył, jak się przekonuje sąsiadów. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417)
+Latem 2009 roku, po dwóch latach pracy, były tam alejki, ławki i staw pełen ryb. Rosną tu stare dęby i rzadkie czerwone buki. „Trzeba się wziąć samemu do roboty”, tłumaczył sołtys, jak się przekonuje sąsiadów. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417)
 
 Park założono w połowie XIX wieku. W rejestrze zabytków jest od 23 kwietnia 1996 roku. [79](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
-
-### Głosy i ogień
-
-W czerwcu 2003 roku Polacy decydowali, czy wejść do Unii Europejskiej. W Stołcznie głosowało 38,7 procent uprawnionych, najmniej w całej gminie. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74560) W grudniu 2009 roku, przed trzecią w nocy, zapaliły się stodoła i obora. Strażacy uratowali dom. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470)
 
 ### Dziesięć miesięcy w lesie
 
@@ -390,7 +396,9 @@ Na początku 2009 roku przy szkole działała też szkółka wędkarska. Zało�
 
 ### Dziś
 
-W październiku 2009 roku kończono budowę wodociągu do sześciu gospodarstw na wybudowaniu. „Nasza studnia wysychała, więc musieliśmy wozić”, opowiadała mieszkanka. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82461) W 2021 roku Stołczno miało 174 mieszkańców. [2](https://www.polskawliczbach.pl/wies_Stolczno) W 1895 roku było ich dokładnie tyle samo. [42](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178)
+W październiku 2009 roku kończono budowę wodociągu do sześciu gospodarstw na wybudowaniu. „Nasza studnia wysychała, więc musieliśmy wozić”, opowiadała mieszkanka. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82461) W grudniu tego samego roku, przed trzecią w nocy, zapaliły się stodoła i obora. Strażacy uratowali dom. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470)
+
+W 2021 roku Stołczno miało 174 mieszkańców. [2](https://www.polskawliczbach.pl/wies_Stolczno) W 1895 roku było ich dokładnie tyle samo. [42](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178)
 
 W lesie leśnictwa Stołczno rosną dwa dęby, które od 2004 roku są pomnikami przyrody. Grubszy ma w obwodzie prawie cztery metry i około dwustu pięćdziesięciu lat. [81](https://bip.ugczluchow.pl/files/file_add/download/15_u314-202101.pdf)
 
@@ -452,15 +460,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **27 X 1898** — Krępsk głosuje w Stołcznie. [45](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
 
-**X 1899** — Pani Loescher z Dobojewa szuka dziewczyny do nauki. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_237_259481/page/n11)
-
 **1903** — Spis majątku: 886 owiec i 52 konie. [46](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up)
 
 **23 II 1903** — Wichura przewraca oborę w Dobojewie. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_049_164144/page/n4)
-
-**VIII 1903** — Loescher z Dobojewa przyjmie na zimę owce z terenów powodzi. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KBHKGCDCA67S4TJ6XCVUBJJE2HMOIAMP?issuepage=12)
-
-**III 1904** — Dwór sprzedaje nasiona koniczyny. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJPX647QONYVUFYECNRAKBDFV37VQC3R?issuepage=11)
 
 **ok. 1 IX 1913** — Żmija gryzie szesnastoletniego Schulza. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_207_168453/page/n5)
 
@@ -484,29 +486,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **24 II 1945** — We wsi stoi sztab niemieckiej dywizji. [51](https://archive.org/details/33rd-waffen-grenadier-division)
 
-**lato 1947** — Przez wieś idą harcerze z Rzeczenicy. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
-
 **14 IX 1947** — 36 rodzin. [57](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+**1954** — Stołczno zostaje siedzibą gromady. [58](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
 
 **V 1969** — Lekcja rysunku z krową. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69863)
 
 **I 1989** — Spór o cenę ziemniaków. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898)
 
-**VII 2000** — Gazeta opisuje wyjazd uczniów ze Stołczna w góry. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59870)
+**23 IV 1996** — Dworski park trafia do rejestru zabytków. [79](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
 **X 2000** — Trzy wsie bawią się na urodzinach Stołczna. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935)
-
-**I 2001** — Gazeta o sukcesie szachistów ze szkoły. [113](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
-
-**2001** — Ponad trzydziestu gimnazjalistów szuka w lesie sideł. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67580)
 
 **VII 2001** — Nowa dzwonnica w Krępsku, wspólne dzieło trzech miejscowości. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
 
 **2002** — Trzy szkoły zawierają porozumienie. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
-
-**VI 2003** — Uczniowie oglądają w Zakopanem skoki Adama Małysza. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74564)
-
-**VII 2008** — Czwartoklasiści wracają znad morza. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535)
 
 **IX 2008** — Dożynki gminne w sprzątanym parku. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576)
 

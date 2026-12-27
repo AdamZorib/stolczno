@@ -400,7 +400,7 @@ W październiku 2009 roku kończono budowę wodociągu do sześciu gospodarstw
 
 W 2021 roku Stołczno miało 174 mieszkańców. [2](https://www.polskawliczbach.pl/wies_Stolczno) W 1895 roku było ich dokładnie tyle samo. [42](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178)
 
-W lesie leśnictwa Stołczno rosną dwa dęby, które od 2004 roku są pomnikami przyrody. Grubszy ma w obwodzie prawie cztery metry i około dwustu pięćdziesięciu lat. [81](https://bip.ugczluchow.pl/files/file_add/download/15_u314-202101.pdf)
+W lesie leśnictwa Stołczno rosną dwa dęby, które od 2004 roku są pomnikami przyrody. Grubszy ma 390 centymetrów w obwodzie i około dwustu pięćdziesięciu lat, drugi 370 centymetrów. [81](https://bip.ugczluchow.pl/files/file_add/download/15_u314-202101.pdf)
 
 ## Kalendarium
 

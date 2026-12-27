@@ -176,7 +176,7 @@ W 1887 roku jedyny nauczyciel, Adam Seehafer, miał pod opieką 57 dzieci. [54
 
 ### Jaromierz na kawałki
 
-Pobliski Jaromierz, po niemiecku Clausfelde, był majątkiem. Latem 1890 roku dzielono go na działki. W sierpniu Emil Salomon z Gdańska ogłosił dalszy ciąg: w niedzielę 17 sierpnia o wpół do czwartej po południu i w następne niedziele. Działki miały być każdej wielkości i w każdej cenie, także na kredyt. [125](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_185_232228/page/n7)
+Pobliski Jaromierz, po niemiecku Clausfelde, był majątkiem. Miał 655 hektarów. Latem 1889 roku gazeta podała, że pan Nehring sprzedał go von Hertzbergowi z Rygi za 321 000 marek. [130](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_181_154423/page/n2) Latem 1890 roku dzielono go na działki. W sierpniu Emil Salomon z Gdańska ogłosił dalszy ciąg: w niedzielę 17 sierpnia o wpół do czwartej po południu i w następne niedziele. Działki miały być każdej wielkości i w każdej cenie, także na kredyt. [125](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_185_232228/page/n7)
 
 ![„Parzellirungs-Anzeige!”](assets/u_parcele1890.webp)
 
@@ -280,7 +280,7 @@ W 1927 roku jeden nauczyciel uczył 44 dzieci w jednej izbie. [49](https://ar
 
 ### Majątek dla osadników
 
-W styczniu 1930 roku gazeta z Oldenburga, na drugim końcu Niemiec, wydrukowała list osadnika z tych stron. Pisał, że jeszcze w tym roku w powiecie zostaną podzielone na gospodarstwa cztery majątki: Sąpolno, [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/), Friedrichshof i czwarty, w druku „Bartenfelde”. To najpewniej [Barkowo](https://adamzorib.github.io/barkowo/). [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SRYPGZ6KYNHEJOC7737N6HBF5A6PV6J5?issuepage=3) Friedrichshof to najpewniej dzisiejsze Dobojewo koło Stołczna. List mówił o planie. Czy z tego podziału powstały zagrody, które widać na mapie z 1935 roku, nie wiemy. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+W styczniu 1930 roku gazeta z Oldenburga, na drugim końcu Niemiec, wydrukowała list osadnika z tych stron. Pisał, że jeszcze w tym roku w powiecie zostaną podzielone na gospodarstwa cztery majątki: Sąpolno, [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/), Friedrichshof i czwarty, w druku „Bartenfelde”. To najpewniej Barkowo. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SRYPGZ6KYNHEJOC7737N6HBF5A6PV6J5?issuepage=3) Friedrichshof to najpewniej dzisiejsze Dobojewo koło Stołczna. List mówił o planie. Czy z tego podziału powstały zagrody, które widać na mapie z 1935 roku, nie wiemy. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
 ### Majątek za pół darmo
 
@@ -366,9 +366,15 @@ W lipcu 2001 roku w Krępsku poświęcono dzwon. Ufundowały go dwie niemieck
 
 ### „Nieuk” i „Nie w sosie”
 
-Na początku XXI wieku uczniowie w Stołcznie wydawali gazetkę „Nieuk”. Kabaret „Nie w sosie” grał „Lektury na wesoło”. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618) W 2001 roku ich szkole groziło zamknięcie, tak jak szkołom w Barkowie i Biskupnicy. W lutym 2002 roku dyrektorzy trzech szkół podpisali porozumienie. W Barkowie zostało gimnazjum, w Stołcznie podstawówka z filią w Biskupnicy. Do Stołczna i Biskupnicy chodziło razem 235 uczniów. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
+Na początku XXI wieku uczniowie w Stołcznie wydawali gazetkę „Nieuk”. Kabaret „Nie w sosie” grał „Lektury na wesoło”. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618) Zagrał też po swojemu bajkę o Kopciuszku. Dobra wróżka była w niej nieuczciwa. Skradzione pantofelki wróciły do właściciela, a Kopciuszka oddano w ręce policji. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67620) W 2001 roku ich szkole groziło zamknięcie, tak jak szkołom w Barkowie i Biskupnicy. W lutym 2002 roku dyrektorzy trzech szkół podpisali porozumienie. W Barkowie zostało gimnazjum, w Stołcznie podstawówka z filią w Biskupnicy. Do Stołczna i Biskupnicy chodziło razem 235 uczniów. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
 
 W 2003 roku rodzice poprosili szkołę o kurs komputerowy. Chcieli „dorównać wiedzą informatyczną swoim pociechom”. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74592)
+
+### Drabinki i łańcuchy
+
+W 2002 roku dzieci z klas od czwartej do szóstej pojechały na pięć dni w Tatry. Na szlakach koło Doliny Kościeliskiej były drabinki, łańcuchy i kilkumetrowe przepaście. „Kiedy podchodziliśmy do Smoczej Jamy, strach było spojrzeć w dół”, wspominała jedna z uczestniczek, z Dobojewa. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67401)
+
+Szkoła jeździła na wycieczkę co roku, w 2000 roku do Czech, a rok później do Niemiec. Pomagały zakłady, w których pracowali rodzice. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67401)
 
 ### Referendum
 
@@ -393,6 +399,14 @@ Park założono w połowie XIX wieku. W rejestrze zabytków jest od 23 kwietni
 Czterej czwartoklasiści przez dziesięć miesięcy obserwowali, jak zmienia się las. W 2008 roku zajęli drugie miejsce w konkursie leśników i pojechali nad morze. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535)
 
 Na początku 2009 roku przy szkole działała też szkółka wędkarska. Założyło ją koło wędkarzy z Człuchowa. Chętnych było więcej niż miejsc. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82322)
+
+### Młody Rejewski na ścianie
+
+Patronem szkoły w Stołcznie jest Marian Rejewski, matematyk, który złamał szyfr niemieckiej maszyny Enigma. [135](https://weekendfm.pl/?n=108904) Od kiedy, nie ustaliliśmy. W październiku 2020 roku pierwszoklasiści pierwszy raz ślubowali na sztandar szkoły. [134](http://spstolczno.pl/uroczystosc-slubowania-kl-i/)
+
+Tej samej jesieni dzieci założyły przy szkole ogród za 15 tysięcy złotych z fundacji. Ciągnik zdarł trawę i pokazało się mnóstwo kamieni. Klasy od czwartej do szóstej sadziły drzewa i krzewy, a w przerwie piekły kiełbaski. [133](http://spstolczno.pl/moje-miejsce-na-ziemi-fundacji-orlen/)
+
+Latem 2023 roku malarze ze Szczecinka namalowali patrona na dwóch szkolnych ścianach. W Stołcznie jest młody, a w filii w [Barkowie](https://adamzorib.github.io/barkowo/) dojrzały. Każdy obraz powstawał tydzień. [135](https://weekendfm.pl/?n=108904)
 
 ### Dziś
 
@@ -450,6 +464,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **8 VI 1885** — Grad zabija 38 kur w Peterhofie. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_134_137905/page/n1/mode/1up)
 
+**lato 1889** — Von Hertzberg kupuje Jaromierz. [130](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_181_154423/page/n2)
+
 **17 VIII 1890** — Dalszy ciąg sprzedaży działek w Jaromierzu. [125](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_185_232228/page/n7)
 
 **XII 1892** — Robotnik Körn zamarza w drodze z Przechlewa. [82](https://archive.org/details/dlibra.bibliotekaelblaska.pl.297.28109271/page/n1)
@@ -502,9 +518,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2002** — Trzy szkoły zawierają porozumienie. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
 
+**VI 2002** — Gazeta opisuje szkolną wycieczkę w Tatry. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67401)
+
 **IX 2008** — Dożynki gminne w sprzątanym parku. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576)
 
 **X 2009** — Kończy się budowa wodociągu do sześciu gospodarstw. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82461)
+
+**16 X 2020** — Pierwsze ślubowanie na szkolny sztandar. [134](http://spstolczno.pl/uroczystosc-slubowania-kl-i/)
+
+**lato 2023** — Na szkole powstaje portret Mariana Rejewskiego. [135](https://weekendfm.pl/?n=108904)
 
 ## Liczby, nazwy, osoby
 
@@ -1039,6 +1061,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 129. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 25 X 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) · PL  
    S. 10 dodatku: „Harcerskie początki z kamieniem w tle”, wspomnienie nauczyciela z Rzeczenicy. — Odczyt ze skanu · XII 2026
+
+130. [„Thorner Presse”, Toruń, nr 181, sierpień 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_181_154423/page/n2) · DE  
+   Wiadomość z Człuchowa z 1 sierpnia: sprzedaż majątku Klausfelde. — Odczyt ze skanu · XII 2026
+
+131. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 XI 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67620) · PL  
+   Wieczór kabaretów: Kopciuszek w wersji „Nie w sosie”. — Tekst rozpoznany maszynowo · XII 2026
+
+132. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 VI 2002, nr 25 (190)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67401) · PL  
+   S. 13, „Na szczytach”: wycieczka w Tatry i lista wycieczek od 1998 roku. — Tekst rozpoznany maszynowo · XII 2026
+
+133. [Szkoła Podstawowa im. Mariana Rejewskiego w Stołcznie, X 2020](http://spstolczno.pl/moje-miejsce-na-ziemi-fundacji-orlen/) · PL  
+   Ogród szkolny za 15 tysięcy złotych z fundacji. — Strona internetowa · XII 2026
+
+134. [Szkoła Podstawowa im. Mariana Rejewskiego w Stołcznie, X 2020](http://spstolczno.pl/uroczystosc-slubowania-kl-i/) · PL  
+   Pierwsze ślubowanie na sztandar szkoły, 16 października. — Strona internetowa · XII 2026
+
+135. [Radio Weekend FM, 2 IX 2023](https://weekendfm.pl/?n=108904) · PL  
+   Marian Rejewski na muralach w Stołcznie i Barkowie. — Strona internetowa · XII 2026
 
 ## O opracowaniu
 

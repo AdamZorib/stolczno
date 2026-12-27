@@ -164,7 +164,7 @@ Dwa ogłoszenia poczty z jednego numeru dziennika urzędowego. [35](https://www
 
 ### Trzydzieści osiem kur
 
-8 czerwca 1885 roku nad Peterhofem, majątkiem na północny zachód od Stołczna, przez pięć minut padał grad. Kule były jak orzechy włoskie. Zniszczyły większość żyta i zabiły 38 włoskich kur pana von Zanthiera. Zaraz potem piorun uderzył obok dużej stodoły i wybił w ziemi szeroki dół. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_134_137905/page/n1/mode/1up)
+8 czerwca 1885 roku nad Peterhofem, majątkiem na północny zachód od Stołczna, przez pięć minut padał grad. Kule były jak orzechy włoskie. Zniszczyły większość żyta i zabiły 38 włoskich kur pana von Zanthiera. Zaraz potem piorun uderzył obok dużej stodoły i wybił w ziemi szeroki dół. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_134_137905/page/n1/mode/1up) Ta sama burza [zabiła parobka pod Rychnowami](https://adamzorib.github.io/rychnowy/#burza).
 
 ![Pięć minut gradu](assets/grad1885.webp)
 

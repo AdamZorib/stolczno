@@ -12,9 +12,11 @@ Zanim powstała wieś, przy dzisiejszej szosie chowano zmarłych. Stare wykazy w
 
 W samym Stołcznie wykaz zabytków wymienia czternaście stanowisk archeologicznych. Cztery to osady z wczesnego średniowiecza. Kurhanu na tej liście nie ma. [79](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
-### Peter i Nyclause
+### Peter i Nyclaus
 
-15 września 1356 roku w Tucholi wielki mistrz Winrich von Kniprode nadał te ziemie dwóm „wiernym” ludziom, Peterowi i Nyclause Trebenitzowi. Dostali 64 [łany](https://adamzorib.github.io/czarne/slownik.html#lan), każdy połowę. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+15 września 1356 roku w Tucholi wielki mistrz Winrich von Kniprode nadał te ziemie dwóm „wiernym” ludziom, Peterowi i Nyclausowi Trebenitzowi. Dostali 64 [łany](https://adamzorib.github.io/czarne/slownik.html#lan), każdy połowę. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-54)
 
 Za to mieli stawać na wojnę w zbrojach i bronić kraju. Mieli też pomagać zamkom: „nowe budować, stare naprawiać albo burzyć”. Podatek był mały, korzec owsa z łanu. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -136,7 +138,7 @@ Stołczno i Friedrichshof miały prawo paść bydło w królewskim lesie. W 1
 
 ### Pan Furbach i dzwony bez kościoła
 
-W 1874 roku majątek należał do Furbacha, dawnego nadleśniczego. Od tego roku prowadził on też urząd stanu cywilnego dla Stołczna, Pawłówka i Krępska. [32](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) W 1892 roku dwór miał cegielnię, wiatrak i mleczarnię. [39](https://www.digitale-sammlungen.de/de/view/bsb11523042?page=55)
+W 1874 roku majątek należał do Furbacha, dawnego nadleśniczego. Od tego roku prowadził on też urząd stanu cywilnego dla Stołczna, Pawłówka i Krępska. [32](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) Przedtem kierował nadleśnictwami Zanderbrück i Lindenberg. [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.015.16456240/page/n4) W 1869 roku przyjmował w Lindenbergu zamówienia na [nasiona sosny](https://adamzorib.github.io/sieroczyn/#nasiona1869). [136](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603635/page/n1) W 1892 roku dwór miał cegielnię, wiatrak i mleczarnię. [39](https://www.digitale-sammlungen.de/de/view/bsb11523042?page=55)
 
 Starego kościoła już nie było. Rozebrano go w XIX wieku i zostały po nim dwa dzwony. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n274/mode/1up) Oba oddano w czasie pierwszej wojny światowej. Jeden był z 1609 roku. Trzeci dzwon, odlany w Gdańsku w 1892 roku, wisiał w osobnej dzwonnicy jeszcze w czasie drugiej wojny. [54](https://poewangelicku.pl/przewodnik/dziedzictwo/stolczno-cmentarz.html)
 
@@ -348,7 +350,7 @@ W październiku 2000 roku Stołczno obchodziło 650. urodziny. Świętowało r
 
 Wszystkie trzy wsie zdobyły po czternaście punktów. Zdecydowały dodatkowe zasady i wygrało Stołczno, przed Krępskiem i Dobojewem. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935)
 
-Gazeta napisała, że dwaj bracia Trebnicowie dostali przywilej na 64 włóki w 1350 roku. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) O dwóch Trebenitzach i 64 łanach mówi też dokument, który znamy z druku. Ma on jednak datę 1356. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najpewniej ten sam przywilej. Świętowano więc pewnie o sześć lat za wcześnie.
+Gazeta napisała, że dwaj bracia Trebnicowie dostali przywilej na 64 włóki w 1350 roku. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) O 64 łanach dla Petera i Nyclausa Trebenitza mówi też dokument, który znamy z druku. Ma on jednak datę 1356. O tym, że byli braćmi, nie wspomina. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najpewniej ten sam przywilej. Świętowano więc pewnie o sześć lat za wcześnie.
 
 ### Szachy i mity
 
@@ -420,7 +422,7 @@ W lesie leśnictwa Stołczno rosną dwa dęby, które od 2004 roku są pomnika
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
-**15 IX 1356** — Przywilej dla Petera i Nyclause Trebenitza. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**15 IX 1356** — Przywilej dla Petera i Nyclausa Trebenitza. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **1570** — Trzej szlachcice i spalona część majątku. [7](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n246/mode/1up)
 
@@ -555,7 +557,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Imiona i nazwiska
 
-**Peter i Nyclause Trebenitz** — pierwsi właściciele, 1356 rok
+**Peter i Nyclaus Trebenitz** — pierwsi właściciele, 1356 rok
 
 **Balthasar Weidelstedt, Petrus i Christophorus Klamanowie** — szlachta w 1570 roku
 
@@ -663,7 +665,7 @@ Długi rząd zagród na południe od Stołczna. [50](http://maps.mapywig.org/m/G
 
 ## Stolzenfelde im Kreis Schlochau
 
-Stołczno, bis 1945 Stolzenfelde, wurde am 15. September 1356 von Hochmeister Winrich von Kniprode an Peter und Nyclause Trebenitz verliehen: 64 Hufen gegen zwei Plattendienste. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1570 teilten sich Balthasar Weidelstedt und zwei Klamans das Gut. [7](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n246/mode/1up)
+Stołczno, bis 1945 Stolzenfelde, wurde am 15. September 1356 von Hochmeister Winrich von Kniprode an Peter und Nyclaus Trebenitz verliehen: 64 Hufen gegen zwei Plattendienste. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1570 teilten sich Balthasar Weidelstedt und zwei Klamans das Gut. [7](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n246/mode/1up)
 
 1841 erhielt das Vorwerk Ellerbruch den Namen Friedrichshof. [22](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=634) Seit 1874 war Stolzenfelde Sitz eines Standesamts, auch für Kramsk und Pagelkau. [32](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) Am 3. September 1884 wurde die Telegraphenstelle eröffnet. [35](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=762)
 
@@ -1080,6 +1082,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 135. [Radio Weekend FM, 2 IX 2023](https://weekendfm.pl/?n=108904) · PL  
    Marian Rejewski na muralach w Stołcznie i Barkowie. — Strona internetowa · XII 2026
 
+136. [„Danziger Zeitung”, nr 5372, 25 III 1869, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603635/page/n1) · DE  
+   Ogłoszenie rejencji w Kwidzynie z 17 marca: nasiona sosny z pięciu państwowych suszarni, wśród nich Lindenberg i nadleśniczy Furbach. — Odczyt ze skanu · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1356–1696 znamy z wydań drukowanych, nie z oryginałów. „Dumne pole” to nasze tłumaczenie nazwy, żadne źródło jej nie wyjaśnia. W Niemczech i Prusach było kilka miejscowości Stolzenfelde. Wybieraliśmy tylko wiadomości z powiatu człuchowskiego. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1356–1696 znamy z wydań drukowanych, nie z oryginałów. „Dumne pole” to nasze tłumaczenie nazwy, żadne źródło jej nie wyjaśnia. W Niemczech i Prusach było kilka miejscowości Stolzenfelde. Wybieraliśmy tylko wiadomości z powiatu człuchowskiego. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Stołczna, w: Ziemia Czarne, https://adamzorib.github.io/stolczno/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
